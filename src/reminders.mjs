@@ -18,17 +18,19 @@ export function evaluateDueReminders(items, leadHours = [24, 2], now = new Date(
       continue;
     }
 
-    for (const h of sortedLeads) {
-      const stage = `${h}h`;
-      if (hoursUntil > 0 && hoursUntil <= h && !sent.has(stage)) {
-        triggered.push({
-          item,
-          stage,
-          stageLabel: h === 1 ? 'Due within 1 hour' : `Due within ${h} hours`,
-        });
-        break;
-      }
-    }
+    if (hoursUntil <= 0 || sent.has('overdue')) continue;
+    const lead = sortedLeads.find((hours) => hoursUntil <= hours);
+    if (lead === undefined) continue;
+    // A delivered, more urgent stage still counts if leadHours has since changed.
+    const alreadyReminded = [...sent].some((stage) =>
+      typeof stage === 'string' && stage.endsWith('h') && Number(stage.slice(0, -1)) <= lead
+    );
+    if (alreadyReminded) continue;
+    triggered.push({
+      item,
+      stage: `${lead}h`,
+      stageLabel: lead === 1 ? 'Due within 1 hour' : `Due within ${lead} hours`,
+    });
   }
 
   return triggered;

@@ -235,15 +235,19 @@ test('evaluateDueReminders triggers 24h, 2h, and overdue stages without duplicat
     { id: '2', title: 'Due in 12h', dueAt: '2026-11-24T18:00:00.000Z', done: false, remindedStages: [] },
     { id: '3', title: 'Already reminded 24h', dueAt: '2026-11-24T18:00:00.000Z', done: false, remindedStages: ['24h'] },
     { id: '4', title: 'Done task', dueAt: '2026-11-24T07:00:00.000Z', done: true, remindedStages: [] },
+    { id: '6', dueAt: '2026-11-24T07:00:00.000Z', remindedStages: ['2h'] },
+    { id: '7', dueAt: '2026-11-24T05:00:00.000Z', remindedStages: ['2h'] },
     { id: '5', title: 'Overdue 1h', dueAt: '2026-11-24T05:00:00.000Z', done: false, remindedStages: [] },
   ];
 
+  assert.deepEqual(evaluateDueReminders([items.find(item => item.id === '6')], [24], now), []);
   const triggered = evaluateDueReminders(items, [24, 2], now);
   assert.deepEqual(
     triggered.map((t) => [t.item.id, t.stage]),
     [
       ['1', '2h'],
       ['2', '24h'],
+      ['7', 'overdue'],
       ['5', 'overdue'],
     ]
   );
