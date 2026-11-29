@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-28T04:34:36.669Z",
-  "dateLabel": "Saturday, November 28, 2026",
+  "generatedAt": "2026-11-29T03:31:21.336Z",
+  "dateLabel": "Sunday, November 29, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
     "currentTemp": 33,
-    "feelsLike": 38,
+    "feelsLike": 36,
     "high": 33,
     "low": 26,
-    "rainChance": 100,
-    "condition": "Drizzle",
-    "fetchedAt": "2026-11-28T04:34:36.803Z"
+    "rainChance": 51,
+    "condition": "Light drizzle",
+    "fetchedAt": "2026-11-29T03:31:21.501Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,71 +34,95 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Chinese AI Firms Confront Dire Future as U.S. Tightens Access to Chips and Tokens",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUtIYnhjUFNSRkJpR2wtTzl0Z3RIekt5dHF0Q0lGamVnNjBPU0Y1V19QY2p3MGc0NVlUSjV6cmVTN2FYVkk1cXJseTJKMXo0UG5LRC1iMU91WlcxbFFwc0p0ZEtKcS1reTVsbk1hWk1YZWpiWHMzYWNXTUg2YjZLYjQwbTFxVUlxRDBVTDRWcTFVa1JsZ2hCNTNGSEhHQWdrNnNCbGctUWU4d0M2cmxB?oc=5",
-          "source": "The Information",
-          "publishedAt": "2026-11-25T14:00:00.000Z"
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-11-28T20:45:00.000Z"
+        },
+        {
+          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-11-28T11:12:30.000Z"
+        },
+        {
+          "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-11-28T10:48:18.000Z"
+        },
+        {
+          "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KdGFSMXE0OHRvdWlRZ0tyT1lhakVJM3lzbmlibjJ0Nm8ydDNOWlgydVJxcWd2SHQ1cUtoeUtmNnFUem9kcUFlcVJnVGpTZ1Zpa25IYjVhUVkycTg?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-11-28T01:30:50.000Z"
         }
       ]
     },
     {
       "topic": "AI Dev Tools & Releases",
-      "items": []
+      "items": [
+        {
+          "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMm01OUZ5Rmo1TWtoMXVGTS1GalloeHpCcTQ3d3RVQmNzYzhtb2Q2X29vXzhidkMxZFBGWHhjNDQ4anBya3doc0I2aXR6SXFUV1pZZGtRYnd5Z1JN?oc=5",
+          "source": "The New Stack",
+          "publishedAt": "2026-11-28T15:34:19.000Z"
+        },
+        {
+          "title": "MCP servers can now deliver AI agent skills, changing what companies approve when they connect one",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS0VjTnRXOWNYWjBfbXlPSnZfV1pBX1RIZnRxcU9la0I2NU1QVzdhZ0lMRExmQUlpNUgwQktub0ZYSG15czE5bzBTaVNBXy1sRGVyQnRHcVdnTXl3aW96S0NScEczQ3pFODZiV1czdm5HdExPbDhTLTlNYVpScFRyMzgzTkNhbE84blNkZTZ1Q3F6dUtMZjVnbGRGZnI5Z2ZWTHh6RWdGRy1NNG43UXN1ZlY0OEVNLTh1NTEzZUhBMXEzZnZOeUpsY2FzTkY?oc=5",
+          "source": "VentureBeat",
+          "publishedAt": "2026-11-25T23:04:19.000Z"
+        }
+      ]
     },
     {
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "OpenAI countersues Apple for stealing trade secrets",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5",
+          "title": "Anthropic's slide tests Wall Street's lofty bets on future AI profits",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE1sRHlKd3Y1aUpqaUVpeFQ3QjFmX191blVmM1gyS0hidW81RjFjSXJjQndnODAwQU9qb3VkYkJfZ3ppYzdBQ1J5cTRUaDMzamxvZVNsYzB6RUpiVzd2RlhxV2hKaDRjTFdhamRKZ3g3MXZDY1c5c3NMalpmc09aQ3JnNGEyQTR5NG85OW9VTEE1NW9md1VKdFYxeTlnbWNjd25UcjVwamhDX1pIaXc?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-11-27T23:00:08.000Z"
+          "publishedAt": "2026-11-25T18:35:00.000Z"
         },
         {
-          "title": "What we know about Megaspeed, the Nvidia customer blacklisted by US",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWVhaTZ1VE1DODl2cm9KdXRyTWgwV1Q4cjRsSzRhOG1wU3FjLUtKajNVN2NIV1VqNU9OS0tTMkF1T1NTTFRiTEtIT1V6aXMzbDctRnR5X3ZTbVFRdEQ5NGE2ZnlOa0c4YjhzN3pRbUJzQTlUZDZwRE5SNlhOSjVzY1UxaXlZWTRDNm1RNmFHLXhZOU40Tm9UcnBKdnVfcnJTemFhT21EOEE1Y3dtNkR3VmZxV0VHTHhGSWVpYlNoSk0?oc=5",
+          "title": "NEWSLETTER: Jensen is back. What’s next for Nvidia?",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanZEaGMtUmdmSmZPX1BXTmtqRG4xUXpNcFFiRmxWY0d2MnBmR0ZUWVRJM1d6Q0N6QzVjZ2NnYXVZTFNXejg5N2JaeWZTYTlHWlZJNFZYb09kS1JsY0ZadXVrLXZXN0lWNmRQdThKMmZOV1NBd0FYNk1CNnVPN0g5Zkd2ajh0c1l4VlFLbkNCYldadTl3c0Jrek0zak9XeW9BTWJMVkJ3?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-11-24T12:01:13.000Z"
+          "publishedAt": "2026-11-25T22:25:00.000Z"
         },
         {
-          "title": "How Nvidia CEO Jensen Huang got entangled in a China chip and spy scandal",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTHlwUlFKVU9ISTVVVDhJZUJ4VDhGY1RBcERJZlRmQkcxSUFJQjJtbC1FNlJfT0RzV3JNQTUzeVBMMU5VZFh0V21vbHhvc0w1V2Y3X0pWbzNVeEhPMHJoOXFVNjN5eXlwdnZ5UWZfeDRfZ0poWTJMdnp3U2lLVmhhSTFUTmVUZklLSnJQZC10Vmlyclo0ckhTQkJZUmVVRGx0YUtkYkEyZmtJMmo5UlJSeWRn?oc=5",
+          "title": "OpenAI taps Cravath litigator for court showdown with Musk over AI dominance",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzJ1c09xSU9NV3J5RGI1Ny1hUkFmV1pURmljRHV5aldoS2tsaTdIMDE2RVBncFNpSmYtWW04eHh4cnlvR3N0Q3Y1MnNSVVNfNmVFUi1KMFk0eTIxclN6TkhhbDNvR2d3S0VncjJlUXhPODlvRVZhcGVGM1NoREFRTHc1QzFFMHlOdjNwSm1DalZ5WTJRa0pTb2YtVloxN3p3ZDNmZkF4bjNORkxJM3ozZlJrRFJSYTJ0cWVORDVmajFmbjA?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-11-23T08:00:00.000Z"
+          "publishedAt": "2026-11-25T21:10:44.000Z"
         }
       ]
     },
     {
       "topic": "AI Deals, Funding & Pricing",
-      "items": [
-        {
-          "title": "Nvidia Earnings and Forecasts Beat Expectations",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdFFIYV9qR0U3Q3Q5bFNVM2VscDYtYU01YkxpSDFVRUkxNkYyX0l1NlNDYmRDU25NaHhJR0JvV0tnMDQxRHBvYkx5Y21WaDVwVDA5MjdaNndERWNmZlp2dzVIdm8ySG40RzJRWGVfY1RCdTNkd2NmVlN2Q3JURVpfNWptNDk?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-11-23T08:00:00.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "Explore the Codex Security Plugin",
-          "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+          "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+          "url": "https://openai.com/business/customer-stories/sumitomo-life",
           "source": "OpenAI Official",
-          "publishedAt": "2026-11-19T00:00:00.000Z"
+          "publishedAt": "2026-11-18T08:00:00.000Z"
         },
         {
-          "title": "Get started with Daybreak Blue",
-          "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+          "title": "Research acceleration: The jagged frontier",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier",
           "source": "OpenAI Official",
-          "publishedAt": "2026-11-19T00:00:00.000Z"
+          "publishedAt": "2026-11-18T08:00:00.000Z"
         },
         {
-          "title": "The Silent Consensus",
-          "url": "https://openai.com/index/the-silent-consensus",
+          "title": "Inside the Codex sandbox",
+          "url": "https://openai.com/index/inside-the-codex-sandbox",
           "source": "OpenAI Official",
-          "publishedAt": "2026-11-18T10:00:00.000Z"
+          "publishedAt": "2026-11-18T08:00:00.000Z"
         }
       ]
     },
@@ -110,38 +134,20 @@
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "url": "https://huggingface.co/blog/video-trainium3",
+          "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+          "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-11-27T00:00:00.000Z"
+          "publishedAt": "2026-11-25T00:00:00.000Z"
         },
         {
-          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-          "url": "https://huggingface.co/blog/training-swarms",
+          "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+          "url": "https://huggingface.co/blog/harness-adapters-at-scale",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-11-26T00:00:00.000Z"
+          "publishedAt": "2026-11-20T00:00:00.000Z"
         }
       ]
     }
   ],
-  "readLater": [
-    {
-      "id": "rl_fe162f0e25cf",
-      "url": "https://github.com/BlushRins/zero-scroll/blob/09fccb76cd765b926adee606c7c266df025a5420/src/reminders.mjs#L5-L31",
-      "title": "zero-scroll/src/reminders.mjs at 09fccb76cd765b926adee606c7c266df025a5420 · BlushRins/zero-scroll",
-      "source": "github.com",
-      "kind": "article",
-      "note": "The 24-hour reminder can be sent after the 2-hour reminder With lead times `[24, 2]`, add a task due at 10:00 UTC and first evaluate it at 08:30. The evaluator returns `2h`. Save that stage and evaluate again at 09:30. It returns `24h`, so the second alert is less urgent even though the deadline is closer. Reproduced by calling `evaluateDueReminders` twice with those timestamps and carrying the first result forward in `remindedStages`. Once a more urgent stage has fired, suppress less urgent stages for that deadline. The overdue stage should still be eligible. [Reminder stage selection]( )",
-      "tags": [],
-      "readingMinutes": 2,
-      "bullets": [
-        "Free 24/7 daily morning briefing, natural-language brain dump inbox, and 3-bullet read-later digest for Gmail, Discord, and mobile web. - zero-scroll/src/reminders.mjs at 09fccb76cd765b926adee606c7c266df025a5420 · BlushRins/zero-scroll"
-      ],
-      "summarizedBy": "extractive",
-      "status": "unread",
-      "savedAt": "2026-11-27T12:12:33.126Z",
-      "digestedAt": null
-    }
-  ],
+  "readLater": [],
   "warnings": []
 }
