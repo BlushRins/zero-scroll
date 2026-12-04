@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-03T21:59:42.010Z",
+  "generatedAt": "2026-12-04T11:27:32.571Z",
   "dateLabel": "Friday, December 4, 2026",
   "timezone": "Asia/Manila",
-  "weather": null,
+  "weather": {
+    "city": "Manila",
+    "unit": "°C",
+    "currentTemp": 28,
+    "feelsLike": 32,
+    "high": 32,
+    "low": 26,
+    "rainChance": 31,
+    "condition": "Light drizzle",
+    "fetchedAt": "2026-12-04T11:27:32.751Z"
+  },
   "schedule": [],
   "dueSoon": [
     {
@@ -24,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Anthropic to launch applied frontier AI lab in India in early 2027",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-03T14:04:39.000Z"
-        },
-        {
-          "title": "Mistral AI applies language model architecture to vehicle crash physics",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT05UUlBLZWV3YW81Uk9GNWRPZWZ1VDBzLVRRU2dCcVZ2OTBUa3Y2M2o3R1hVT1ZWdENnWFNjaUtrSEJ0YTd4ZHRadm9SYlNWbkFzUjZVZzlNYXRHZkt3NGd3ZEJEdUlsZ1J2R3AwaklQeVUwM0otcGlKVUFzTFBmRlktQU1yTGh1b2wzbDdiek9lMFBuMS1xamw5RXI?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-03T14:00:08.000Z"
-        },
-        {
-          "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
+          "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40eE5DOUpKZXo1emFKRV9VX1hBTUFXczF3MVpHcHVSZUU5eHdSTWRuMjJWMDVJUWZwdmhJZWxFVkRmNmVWbjdIU19BLVRuUXVJYUV1UEFfNkhGS21QcGJpbjV2aTBUbHJrZjdFU0gtVdIBdEFVX3lxTE1OczdSQkVPQWg2bC0ySzgtWmY0YmFoamJfamEwWkJMNjFFQ3BnSnQ4ZU5kdlZPbkJIV3ByZWZERjRPQjhVQUpNWWJ6dW9yZ0d0U1Uta3BoaHB2ZlNkYVdaelRTekNDV3RWQ1NHMUVpXzZlYWQ0?oc=5",
           "source": "CNBC",
-          "publishedAt": "2026-12-03T11:00:01.000Z"
+          "publishedAt": "2026-12-03T23:53:46.000Z"
         },
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
-          "source": "BBC",
-          "publishedAt": "2026-12-03T14:55:41.000Z"
+          "title": "Mistral unveils new AI model for car crash simulation",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-03T14:50:23.000Z"
+        },
+        {
+          "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
+          "source": "VentureBeat",
+          "publishedAt": "2026-12-04T01:51:48.000Z"
+        },
+        {
+          "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUC01UEc3c0lPMWZtbkxxOTg1WGxnS05oeWppaG9YTEhIYXNCUWdoZkM1MENWVHRRb1laMzNraS1STTlGbzVWMWwyQmdnZkVHOWJHYVhfNWRmc29vM3NpMTltUFZXTm80R256S3dHUXVvSE56a3ktenl0b3hGaDUwejhHSmV3bFFGdDFsTlpYNTB2UFA2cHp1WHJzazhzSTlKcmp6WkdwZGFCbS13Y1lBNm50dFpqWlRYMUdYNmNhRV9VS0dUVWp2ZzZIaw?oc=5",
+          "source": "VentureBeat",
+          "publishedAt": "2026-12-03T19:49:35.000Z"
         }
       ]
     },
@@ -53,22 +63,16 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzd3T0dHRUFaaU5Bc25PMndWMUptTGxXbkpMdmt2T3FpbjBQUjUySXRQMXk5NmNrVVNjMlpjTVBNUnRUNHJNaGFkeGVaX1RvRS1jMk1acHZDbHNocUMtQ3RQSlQ3QW1seVZESl8tQWt3ak1XNXU5YnFpd1lrZmNvTFRsUC1hY1NiRC1xVE03ejIxdnE0enc?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-03T02:10:36.000Z"
+          "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVNtcDhBQ1h1S2hQbGoyTzNpeDg3Q3NBbmpVRGxtY1B3OEd6N1lGcTlRbHRtRDJtbVdqYUpQVHdtVkhVdXd5RU5Tang1NEhHMkw1SDd4SmFLQ1FVZDdoUDJPbVIwZG1mTFFoZ0xHZS1qekRGOFNfWG5tQzB4cnp0OXdzMFZkMmtWLWh2ckgySVVYa2p6MmM2bEU4OEQzLUQ1Q3Fsb1YzLV9za3kxZHJPYzl1c1E2MHc?oc=5",
+          "source": "The Register",
+          "publishedAt": "2026-12-03T18:48:00.000Z"
         },
         {
-          "title": "Deployment throughput shows where AI coding gains stall",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWd0YWdyUkhfRjV2WXh0b05tTVNhM3ZLeXNXT2xWZFJRVU5UdnB0U2NGZjlBSHNucHQtejBfMnVJWkhCTkRoTG8wRzJ1d002Rlh2cEJ1N3FmQ0tqbXFxNGxHOU1hbVQzTWNubF9kRDdDSEVPdkhGNDVxbzluNWo5Nzh1bHdfUQ?oc=5",
-          "source": "The New Stack",
-          "publishedAt": "2026-12-01T14:44:22.000Z"
-        },
-        {
-          "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pb0ZIMkVLdDg5RjViUWs4V3V2b0VpRE5NeUFYUXg3aWdaajBPcDN2blN6b01jNklhZWE3M3lzVXVCQnh2Yy0zNGlfd055bjBTdWhLeTJzMHctLU94?oc=5",
-          "source": "The New Stack",
-          "publishedAt": "2026-12-01T20:34:25.000Z"
+          "title": "IBM Quantum Generative AI Coding: Skills, MCP & Guardrails | AgentsPulse",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSdHNhMnExREdxY1hkekZRNndmRlRPMmNHWk9qclRzQkEwSGhRYVBTT1NKZmFvOWhVdHdmeWxJazdsZDNrdWlTcFNoUFhDWHpYYlZqdFVUVTh5aFZZMHFPZ2pNdFdGR01lekNMZlBCZHUtbW5UU0ctTkNSNGJqUQ?oc=5",
+          "source": "GitHub",
+          "publishedAt": "2026-12-02T16:00:00.000Z"
         }
       ]
     },
@@ -76,22 +80,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "AI encryption scare ebbs, but new security fears emerge",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5",
+          "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-11-30T22:34:00.000Z"
+          "publishedAt": "2026-12-04T07:08:45.000Z"
         },
         {
-          "title": "Cerebras shares surge on Nvidia tie-up to speed up AI agents",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5",
+          "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-01T16:09:00.000Z"
+          "publishedAt": "2026-12-03T00:04:00.000Z"
         },
         {
-          "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+          "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-03T20:55:41.000Z"
+          "publishedAt": "2026-12-01T20:42:00.000Z"
         }
       ]
     },
@@ -99,10 +103,10 @@
       "topic": "AI Deals, Funding & Pricing",
       "items": [
         {
-          "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R30gF_QVVfeXFMTkZ4bnFwM0d1NW9QYlRFeldnRUJQUFdqOHEwc3VsZDVOb1BxMWJBVEw1RmRrMUFUcU04NU5QQzFPb2xBWTA5X3NETDRIOGJockwtMkFRa3hwRUNibnVjRU41SnZ2OGU5WWsyaEZjeWg1ZUpiZVBQOXlta3ptWDNrMA?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-12-01T18:23:26.000Z"
+          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnNSLUNTeHhxZFdjWkl0cDJTZHZSMFhGbnFENjBGYk1mRzlQRzlTaFV1bDItem84WUxTX0FXRUNnb21zYUpkZy1PX2hlTXVWa2hoSlByRmNpTWxGY1dJd0RBZkU3X25aNFJIeDVEcU8ta3k0RUJWQWNHcVZvbVBQVXR6cjJLUnFDRTNndk92eW1mN0dHV0FZaTJieWVoS2IzVk1nSHdZSjc?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-01T21:31:12.000Z"
         }
       ]
     },
@@ -110,22 +114,22 @@
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "How we measure alignment",
-          "url": "https://openai.com/index/how-we-measure-alignment",
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-03T12:00:00.000Z"
+          "publishedAt": "2026-12-02T20:00:00.000Z"
         },
         {
-          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "url": "https://openai.com/business/customer-stories/intuit",
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-03T14:00:00.000Z"
+          "publishedAt": "2026-12-02T20:00:00.000Z"
         },
         {
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-03T08:00:00.000Z"
+          "publishedAt": "2026-12-02T01:05:00.000Z"
         }
       ]
     },
@@ -137,22 +141,20 @@
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-03T15:55:32.000Z"
+          "publishedAt": "2026-12-04T00:00:00.000Z"
         },
         {
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "title": "Voice Code Bench joins the Open ASR Leaderboard",
+          "url": "https://huggingface.co/blog/voice-code-bench",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-03T05:01:31.000Z"
+          "publishedAt": "2026-12-02T00:00:00.000Z"
         }
       ]
     }
   ],
   "readLater": [],
-  "warnings": [
-    "Weather: The operation was aborted due to timeout"
-  ]
+  "warnings": []
 }
