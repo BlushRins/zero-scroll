@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T04:07:15.070Z",
-  "dateLabel": "Saturday, December 5, 2026",
+  "generatedAt": "2026-12-06T03:43:21.237Z",
+  "dateLabel": "Sunday, December 6, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
     "currentTemp": 32,
-    "feelsLike": 35,
+    "feelsLike": 34,
     "high": 33,
-    "low": 27,
-    "rainChance": 51,
+    "low": 26,
+    "rainChance": 0,
     "condition": "Overcast",
-    "fetchedAt": "2026-12-05T04:07:15.306Z"
+    "fetchedAt": "2026-12-06T03:43:21.385Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLTVybzZWa0xkSnBZVjFnOW8waXM5LS01VUhDNUV3UFR3UG9BVTNxRVZjanUtNVpYNmZRVDM4cFJFQXVYQ3dLcmRsNWI5YXhRWUlNMXVQWWdiRzlILTRsNU1XZ0U1TG9nek9TWi1zYmRkUWpCN1RjZzBUY2JlMEU1N0RBXy1VMGhGdTBRMA?oc=5",
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-12-05T10:59:40.000Z"
+        },
+        {
+          "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5",
           "source": "The Decoder",
-          "publishedAt": "2026-12-04T17:12:56.000Z"
+          "publishedAt": "2026-12-05T16:07:52.000Z"
         },
         {
-          "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWkZORkU0S2ZBNXNkWkp3NDMwV1dhdGluNFNWQ19WSHltSkdjV1ItZmRNQXlSWDNQNUp3X2FBQ1diZ2RWejB3MVZITHpJQ3R1Z3hDa0g2NXBlX2c2SUc0OUNfa1JCb04yUjd3MUlmTjBWQ3NVMXFqQmRwcW1NYUtBc1pn?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-03T10:00:40.000Z"
+          "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-05T14:35:46.000Z"
         },
         {
-          "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
-          "source": "The Information",
-          "publishedAt": "2026-12-03T00:00:00.000Z"
-        },
-        {
-          "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVE9rT2o0YXNja2FLdUdBSnJPTlJ4N09pMFZvM010TVY4VDJUdm5OU2tKVTlxeXRhT21mRjZwOEhGRkhuTjZPVWNHZFo0bXA2SVE0TkhWREVkVVk0N1o2MUxuYURSN01UMzJoMjNXVjdzNlBIc2luZGdENjc0dUw3SHpSNmsyVUU?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-03T12:23:38.000Z"
+          "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2VEc0xzYzJVSm5RSEI1cFBzWk9SLVhtMkE1eFNPM1NXV3puekFkVE5tTHFqMVR4SUdmOExiNDBVS3UzZ2tvYnN5RWVHS2s5b0RoSEFPV0hkRElGNW9LYjVuY2JXSkg5U09tN3pISmNrenVQclF5UHZXMEI0eTVPNGNGUW43TU9YMVNCcmF1NDR0a1p6c2JpcmYwb3FJYkRMd3NCVk9MZ0tKX2M?oc=5",
+          "source": "WIRED",
+          "publishedAt": "2026-12-03T12:00:00.000Z"
         }
       ]
     },
@@ -63,22 +63,16 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92Q3JjdDlaMUg4Q1BsWnRCaXlYRzBSYlRsWDQ1ekhzcDY1Ynh2QzNJdUxwY2JSX2RQZHhZdnQzWDdtb1lVNXJ0eXkyMU1yTzljdmoxUUs0enVFNS1meUFj?oc=5",
+          "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CaW1jNjBJeDRZTUNDXzZTNkF3NUgtVVJHODVnMmlFbkszSFpCbDNoSjE1ZkZ1Y0x3bmNaeVlVOVFwT3lPa0l6blo5MzI3TTRNeXk0MmhJNjZWYmtIdkE?oc=5",
           "source": "The New Stack",
-          "publishedAt": "2026-12-04T20:30:33.000Z"
+          "publishedAt": "2026-12-04T10:50:33.000Z"
         },
         {
-          "title": "Claude Code will now summarize your session at 400K tokens instead of 1M",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVU9pVVdQWm1BZTFOdGoxVldwTVlHdkNJcnJXZnNDNWZEa3diQ0pmNlBZLVpjNmZTenpKUDdvM3dVeXJ2aVhjZG1qaG5CTDA1M3FLbjB5WDZpNDViZDJESWR3?oc=5",
-          "source": "The New Stack",
-          "publishedAt": "2026-12-04T14:40:33.000Z"
-        },
-        {
-          "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XTUFCX2RKZkdXVVFhQ3NIZUFHZllHQ1NUN3ZkejZNMlkyeGlQaEpjUlNseW1UMy1VZkRBNGk0VXptU1Y2TW1SMVB3MVRNYzRjYmxKZFdadU5BN1dFUGFr?oc=5",
-          "source": "The New Stack",
-          "publishedAt": "2026-12-03T20:25:31.000Z"
+          "title": "Claude Code Auto Compact Window: 400K Default, Settings, and 1M Fix",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LRnZwYkxBUlhsVXgtdUpmNXE5VmF4YXJMRWZlZm0zOVB0ajdEMTVncDVBSnIzbjVUeC1ScTdNRzdDcTBPWmFMSmQtbGxUMVpRazJsM1hHT0NvbVdLeExUQ2pvTUk1QlZ4eVVHQVlGYkJ6M2FuVWxqX0h5Tk0?oc=5",
+          "source": "GitHub",
+          "publishedAt": "2026-12-04T16:00:00.000Z"
         }
       ]
     },
@@ -86,22 +80,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "China-linked hackers used AI to breach US agencies, NYT reports",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+          "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-05T01:06:53.000Z"
+          "publishedAt": "2026-12-05T19:58:12.000Z"
         },
         {
-          "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+          "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1TekRCSFl5aEpkUFBYU1d5cUtBZTZyMUtZVURBYUQwODVKQmlQMzd0Y01sSktoQzl6ZmFKY1hXMENlZ1Zjc21zM1BUUFBwSUU1ejh5a0JtN25zVHZyaHc5MERKSlZmRXVCeVN3TEcxUGxLeWZIRVVMNHVpblBBMGNLTFE2NWE5RlE3ZGZOY00yZnJPYjZ5QWx5NFdBQzZnak5sdFZvTVl3M2ZlcVFNRk16Y0VOOTlIQjZN?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-04T21:33:24.000Z"
+          "publishedAt": "2026-12-03T22:14:08.000Z"
         },
         {
-          "title": "Nvidia lawyer says former Megaspeed executive sought job, contradicts CEO on key issues",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
+          "title": "US appeals court revives news outlets' AI training lawsuit against OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlktYWt4S2x5M3MzZm1WZXYzeUVSa2ctM1F3cGhIZE8tTVdUVHJnczlXY1RBSEVDZk41S1RWSnJULXBoeDZncDcxbEN3UHBYeDZ3dFRZYmpSMF9WTF90SVV4ekt2X2Vqd1NJQ2p6eUhDUWhuNGd0RlFtcmZRTmhfNTdGdVE4em9hV01nYXUyQXBod05XanR3QkNYRHl5WEJwUnhfZVQyZkswQ0s3YUFCLTdHRFM2VWtTTW1EdTNyVWRJNDQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-02T11:03:00.000Z"
+          "publishedAt": "2026-12-04T18:43:28.000Z"
         }
       ]
     },
@@ -113,22 +107,22 @@
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-04T16:00:00.000Z"
+          "publishedAt": "2026-12-05T09:00:00.000Z"
         },
         {
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "url": "https://openai.com/business/customer-stories/godaddy",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-04T00:00:00.000Z"
+          "publishedAt": "2026-12-02T00:00:00.000Z"
         },
         {
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "title": "Momentic builds software tests that adapt as products change",
+          "url": "https://openai.com/business/customer-stories/momentic",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-02T08:00:00.000Z"
+          "publishedAt": "2026-12-02T00:00:00.000Z"
         }
       ]
     },
@@ -140,16 +134,16 @@
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-04T15:30:06.000Z"
+          "publishedAt": "2026-11-30T15:10:01.000Z"
         },
         {
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-01T15:50:26.000Z"
+          "publishedAt": "2026-11-30T13:56:10.000Z"
         }
       ]
     }
