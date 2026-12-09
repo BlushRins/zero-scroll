@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T08:02:19.375Z",
-  "dateLabel": "Tuesday, December 8, 2026",
+  "generatedAt": "2026-12-09T07:30:45.193Z",
+  "dateLabel": "Wednesday, December 9, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
     "currentTemp": 33,
-    "feelsLike": 37,
+    "feelsLike": 34,
     "high": 34,
-    "low": 26,
-    "rainChance": 65,
-    "condition": "Light drizzle",
-    "fetchedAt": "2026-12-08T08:02:19.549Z"
+    "low": 27,
+    "rainChance": 30,
+    "condition": "Partly cloudy",
+    "fetchedAt": "2026-12-09T07:30:45.296Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,46 +34,128 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-05T13:32:45.000Z"
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-08T18:19:17.000Z"
+        },
+        {
+          "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-12-09T01:52:49.000Z"
+        },
+        {
+          "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-08T10:01:57.000Z"
+        },
+        {
+          "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdTB6aXVlUVJmcU1WVHhneXZUcXljVWxWcWRtV1Z6NmRNbXllLUI2Tjl3Uk1Pb3p0MFBGajFNZ0Z1RDUxRTlhSFE0Ny0wcVB4U19uUWpzc2hKOVpoWUd0ZVowcWtzWENzMDJMMUdxZjZCUHFYZ3pLT1pEWnJlUzNzQmVqTmpYTHhSX0VIdlhQU1hEaTN2djQzRFFWcFNLZG12RFdIR1k4N3A1WjNmS2lvVldhRkM?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-08T16:16:34.000Z"
         }
       ]
     },
     {
       "topic": "AI Dev Tools & Releases",
-      "items": []
+      "items": [
+        {
+          "title": "AI coding agents are forcing us to automate verification",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCeE9HSkJ6OGd5Wm1vc1pSbW1YUmlZOENyVjZWZGVTLUV4TndEQnp4cFJUZGZrbnUwNEZMMVhTZ0NNTk5fb0tqT1BGVjgwelpiT2hhZ1FZZXY4SWFqa0NBdWRDa04?oc=5",
+          "source": "The New Stack",
+          "publishedAt": "2026-12-08T14:00:57.000Z"
+        },
+        {
+          "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMnhKajVyRmpNUGN2azlqaW4zeFI3SlNCbWtoVXIwZE5ZQS01SkZaYXBOckZzVGtiTXc0a3ZNT0lJS0VVRHVQWDFXalA0UG9IOUJUZFVHcmpXSjc0c05HVmVOakw?oc=5",
+          "source": "The New Stack",
+          "publishedAt": "2026-12-08T15:50:57.000Z"
+        }
+      ]
+    },
+    {
+      "topic": "Verified AI Leaks & Early Reports",
+      "items": [
+        {
+          "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-08T22:40:08.000Z"
+        },
+        {
+          "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-08T11:22:26.000Z"
+        },
+        {
+          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-07T22:13:10.000Z"
+        }
+      ]
+    },
+    {
+      "topic": "AI Deals, Funding & Pricing",
+      "items": [
+        {
+          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDVGM2stbnNEMlFtQ0NocEhIc1dldVJBX0pZOTBTazRFME5hMEg2bFRuOU5zWFRPN1ByOHVMRDlVaWlwSTI4b1pWZWhBY2hRYmhfX1F5OGQ3X1Z1ZzN4R2tmY0xiUmJxUXZhbTBMX1RYQm9oa1ljS0RaTGZzbDYwUTl0S2c0TVJfeUE?oc=5",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-07T14:29:39.000Z"
+        }
+      ]
     },
     {
       "topic": "OpenAI Official",
-      "items": []
+      "items": [
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "OpenAI Official",
+          "publishedAt": "2026-12-08T18:00:00.000Z"
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "source": "OpenAI Official",
+          "publishedAt": "2026-12-08T08:00:00.000Z"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI Official",
+          "publishedAt": "2026-12-08T05:00:00.000Z"
+        }
+      ]
     },
     {
       "topic": "Google DeepMind Official",
-      "items": []
+      "items": [
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "source": "Google DeepMind Official",
+          "publishedAt": "2026-12-08T14:20:38.000Z"
+        }
+      ]
     },
     {
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "Post-quantum SSH on the Hub",
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-08T00:00:00.000Z"
-        },
-        {
-          "title": "Harness Adapters for All, Now!",
-          "url": "https://huggingface.co/blog/harness-adapters-for-all",
-          "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-07T00:00:00.000Z"
+          "publishedAt": "2026-12-08T20:06:21.000Z"
         }
       ]
     }
   ],
   "readLater": [],
-  "warnings": [
-    "News: Verified AI Leaks & Early Reports: HTTP 429",
-    "News: AI Deals, Funding & Pricing: HTTP 429"
-  ]
+  "warnings": []
 }
