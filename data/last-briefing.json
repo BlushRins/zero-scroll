@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T07:30:45.193Z",
-  "dateLabel": "Wednesday, December 9, 2026",
+  "generatedAt": "2026-12-10T11:07:14.410Z",
+  "dateLabel": "Thursday, December 10, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 33,
-    "feelsLike": 34,
+    "currentTemp": 29,
+    "feelsLike": 32,
     "high": 34,
-    "low": 27,
-    "rainChance": 30,
-    "condition": "Partly cloudy",
-    "fetchedAt": "2026-12-09T07:30:45.296Z"
+    "low": 24,
+    "rainChance": 75,
+    "condition": "Moderate showers",
+    "fetchedAt": "2026-12-10T11:07:14.510Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-12-08T18:19:17.000Z"
-        },
-        {
-          "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
-          "source": "BBC",
-          "publishedAt": "2026-12-09T01:52:49.000Z"
-        },
-        {
-          "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
+          "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5",
           "source": "The New York Times",
-          "publishedAt": "2026-12-08T10:01:57.000Z"
+          "publishedAt": "2026-12-09T20:08:15.000Z"
         },
         {
-          "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdTB6aXVlUVJmcU1WVHhneXZUcXljVWxWcWRtV1Z6NmRNbXllLUI2Tjl3Uk1Pb3p0MFBGajFNZ0Z1RDUxRTlhSFE0Ny0wcVB4U19uUWpzc2hKOVpoWUd0ZVowcWtzWENzMDJMMUdxZjZCUHFYZ3pLT1pEWnJlUzNzQmVqTmpYTHhSX0VIdlhQU1hEaTN2djQzRFFWcFNLZG12RFdIR1k4N3A1WjNmS2lvVldhRkM?oc=5",
-          "source": "Bloomberg",
-          "publishedAt": "2026-12-08T16:16:34.000Z"
+          "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-09T20:03:32.000Z"
+        },
+        {
+          "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZFN5UGE1ZnpDdmN3X3ROMUo2ZktYcXlXbkJRYWp6QmhZc3pDSXNoSktfczFSSTBkLS1pdkhVX1hqZFdLM1JNbldZNFBGdGFlNldkN0pUTEJCZWc3SzIwNExjWlUzSWRLZEpkWGUxTkVRbFNNZ25wQURQQVJWR0FkNVp2TGQ0VUxnM2o4MHFvLTNya2xtUlNRRzNoRVJmVUczQzlFU0tGNkNEZEpZUW5VYnRmSTcyWFNabFg2NUQxeFExTW05dTZBWjJGVHVpUGR1Qy0tbjNQdkNVTEtPaGRrWVFUclhMZkhTVXRLbUExM0RqV0p5ZGc?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-12-10T09:27:12.000Z"
+        },
+        {
+          "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX0gF6QVVfeXFMTjRUS3FBNUFEbjdxUlNPLVFFeFltNk1fTXg3SFFDUkt3cDZ6XzVqTERFenJfMmhuVFRnNWR0YkVueExuenVrZzRwRlRNRVhJQTB3ODMwRmdUVU5sNUxLMEpkOGMtTFRXTHVCZHhQaHBTMUF5LXpWSHE2Nnc?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-09T14:30:02.000Z"
         }
       ]
     },
@@ -63,16 +63,22 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "AI coding agents are forcing us to automate verification",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCeE9HSkJ6OGd5Wm1vc1pSbW1YUmlZOENyVjZWZGVTLUV4TndEQnp4cFJUZGZrbnUwNEZMMVhTZ0NNTk5fb0tqT1BGVjgwelpiT2hhZ1FZZXY4SWFqa0NBdWRDa04?oc=5",
+          "title": "The 5 levels of AI coding agent autonomy end at verification",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5abnltVkt3MTZQMld0eExfRlRLVGNhdjNqU1hObGNXd0hYaXJSWEVmOGFJel9VbmlxVmE0a29PRGplV2NzeHFvMV9WU2dKTmpQY0Q2c3AyUGhRYXVq?oc=5",
           "source": "The New Stack",
-          "publishedAt": "2026-12-08T14:00:57.000Z"
+          "publishedAt": "2026-12-09T14:00:59.000Z"
         },
         {
-          "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMnhKajVyRmpNUGN2azlqaW4zeFI3SlNCbWtoVXIwZE5ZQS01SkZaYXBOckZzVGtiTXc0a3ZNT0lJS0VVRHVQWDFXalA0UG9IOUJUZFVHcmpXSjc0c05HVmVOakw?oc=5",
+          "title": "Proton takes on Claude Code with Lumo Code, a \"privacy-first\" open-source coding agent",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44NEtpcjJUSUFpRXBhSWNBdmprQlRpTEsxaTFvTm1DQjRmdHVOWEZzcUtmck1PR3hPb1p1VUM5cEJJM3BwWXQ5dkh3VnNIa1dzSmsxQVYzQnJWZ3V2?oc=5",
           "source": "The New Stack",
-          "publishedAt": "2026-12-08T15:50:57.000Z"
+          "publishedAt": "2026-12-10T11:03:30.000Z"
+        },
+        {
+          "title": "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9weFcyU0RXd0YybzdtOXdjWkJHelJQT3l5T3BfMG9nb0o3QkloX2NQWG1BQjV1QkFDdy0xOUZuQTdhZ01VYXlad19aNUl0bTlRek1rY0h2ZkxpeFhwcUc4?oc=5",
+          "source": "The New Stack",
+          "publishedAt": "2026-12-09T17:01:56.000Z"
         }
       ]
     },
@@ -80,22 +86,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
+          "title": "Nvidia says most data posted by hacking group came from third-party supplier",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjViWTA1eG01Q2NIaEhjb0otbjRtSGhYYmxzMTA1amNpWDNYZ083Nkpyb2FxWUZwbW5Gd1V1akt6bDF6UDNRSDd3RWltRm14TmVCVG5SaE9lc21EdXpnODd3Rkx0cEVkbklUOFBjajV6d2UzWUZPWUk5eHNaa3FoaTlaLWItamJtanF3T1VDajRMRWhQRjlDa2d4TXBVSFZCMkliMWZjdUNGSmp1Z1NWYXdlU0hxRlRFTXNweFg2Z0t5QQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-08T22:40:08.000Z"
+          "publishedAt": "2026-12-09T22:18:37.000Z"
         },
         {
-          "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+          "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-08T11:22:26.000Z"
+          "publishedAt": "2026-12-10T09:28:58.000Z"
         },
         {
-          "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+          "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-07T22:13:10.000Z"
+          "publishedAt": "2026-12-08T16:31:00.000Z"
         }
       ]
     },
@@ -103,10 +109,10 @@
       "topic": "AI Deals, Funding & Pricing",
       "items": [
         {
-          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDVGM2stbnNEMlFtQ0NocEhIc1dldVJBX0pZOTBTazRFME5hMEg2bFRuOU5zWFRPN1ByOHVMRDlVaWlwSTI4b1pWZWhBY2hRYmhfX1F5OGQ3X1Z1ZzN4R2tmY0xiUmJxUXZhbTBMX1RYQm9oa1ljS0RaTGZzbDYwUTl0S2c0TVJfeUE?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-07T14:29:39.000Z"
+          "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-08T11:00:01.000Z"
         }
       ]
     },
@@ -114,44 +120,43 @@
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-08T18:00:00.000Z"
+          "publishedAt": "2026-12-09T18:00:00.000Z"
         },
         {
-          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-08T08:00:00.000Z"
+          "publishedAt": "2026-12-09T16:00:00.000Z"
         },
         {
-          "title": "Millennium expands access to OpenAI models and expertise",
-          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-08T05:00:00.000Z"
+          "publishedAt": "2026-12-09T09:00:00.000Z"
         }
       ]
     },
     {
       "topic": "Google DeepMind Official",
-      "items": [
-        {
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "source": "Google DeepMind Official",
-          "publishedAt": "2026-12-08T14:20:38.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "url": "https://huggingface.co/blog/allenai/specter3",
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-08T20:06:21.000Z"
+          "publishedAt": "2026-12-10T09:18:08.000Z"
+        },
+        {
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face & Open Weights",
+          "publishedAt": "2026-12-09T19:14:53.000Z"
         }
       ]
     }
