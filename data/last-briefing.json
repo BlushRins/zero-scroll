@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T09:54:53.656Z",
-  "dateLabel": "Sunday, December 13, 2026",
+  "generatedAt": "2026-12-14T10:31:27.271Z",
+  "dateLabel": "Monday, December 14, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
     "currentTemp": 30,
     "feelsLike": 33,
-    "high": 34,
+    "high": 33,
     "low": 26,
-    "rainChance": 4,
-    "condition": "Mainly clear",
-    "fetchedAt": "2026-12-13T09:54:53.829Z"
+    "rainChance": 43,
+    "condition": "Light drizzle",
+    "fetchedAt": "2026-12-14T10:31:27.446Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,57 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXc5RnJScndjOVprN0tuRVFjZWtSQ0dIQVhXZjNHRnFIZU44R3hSaXU2c1k3dnVhamFlZUU2R1M3MVU3aTl4anV5aVNha2QtdTZnUTZYVVN4RTJ3N0RGbFAwbHZFRm0yM3ZOTTBxOEtXcVhxZ052U1JfaWt0enB5QVA2aVBSOHdGdER0N2pFaWVSNFQzWndGRjZVMk5yMnFKNE9hM0RCb0RKZENGLTFUeW1tT2VkejcxUUx5WXdNQ0hIOGRPV0tOX21R?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-11T12:29:30.000Z"
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-12-14T04:45:19.000Z"
         },
         {
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
           "source": "TechCrunch",
-          "publishedAt": "2026-12-12T18:00:00.000Z"
+          "publishedAt": "2026-12-13T19:33:17.000Z"
         },
         {
-          "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-11T20:05:00.000Z"
-        },
-        {
-          "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkNsanVZclZfZGkzRmFfb2RGMFpiaHZZd2FZNV9iU0M2UkE2RGlZRHhVQW93Z1ZkUlUyWXZlMV9YV3FVN2p0YUZVeFRyVUduMkVGTzhUanpITDBQbkpyZlktazlCYUJXdF9yOHNIUGJkTWk1LXF2aDBydDV1LTNqTzd4dU5ybjNsRlQ1ZkJUYW1EVEgtNVI4?oc=5",
-          "source": "Ars Technica",
-          "publishedAt": "2026-12-10T17:25:57.000Z"
+          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenVXQV9UV2c0UzJmZllLY0QwM21YdE5PM0FuQTRSRUFIMUc1Q2lZT09GSktnek1GY3UzbkYtOGlvcnFnRHh0bk5LRFRSdWFuS3ZNN3lOay1haUlZTm1QNTJzeWZBLTIzSmZMOGl3UEM3Z3kyUnhVa3pfbm12bE9Ea0Q0OEtVM29DM085eHR3OVY5OHNjNUhZeG1ZQ05xNmpKODJDQlREOENJbXRiMDJVNUlubWVsRmRsdHpiUExuZHpLM3lHdHY4MmpLM0gtR3dkMGxmM2RTZngzQQ?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-12-13T11:22:52.000Z"
         }
       ]
     },
     {
       "topic": "AI Dev Tools & Releases",
       "items": []
-    },
-    {
-      "topic": "Verified AI Leaks & Early Reports",
-      "items": [
-        {
-          "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-12T12:31:14.000Z"
-        },
-        {
-          "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-07T18:39:32.000Z"
-        },
-        {
-          "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-11T04:16:23.000Z"
-        }
-      ]
     },
     {
       "topic": "AI Deals, Funding & Pricing",
@@ -102,20 +73,22 @@
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "Phonon TTS now speaks 15 languages",
-          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
           "source": "Hugging Face & Open Weights",
           "publishedAt": "2026-12-10T00:00:00.000Z"
         },
         {
-          "title": "Accelerating Color’s beta development with open models",
-          "url": "https://huggingface.co/blog/color-speech",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-10T00:00:00.000Z"
+          "publishedAt": "2026-12-09T17:04:49.000Z"
         }
       ]
     }
   ],
   "readLater": [],
-  "warnings": []
+  "warnings": [
+    "News: Verified AI Leaks & Early Reports: HTTP 429"
+  ]
 }
