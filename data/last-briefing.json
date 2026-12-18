@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T03:03:22.310Z",
-  "dateLabel": "Thursday, December 17, 2026",
+  "generatedAt": "2026-12-18T01:57:51.920Z",
+  "dateLabel": "Friday, December 18, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 32,
-    "feelsLike": 36,
+    "currentTemp": 31,
+    "feelsLike": 34,
     "high": 33,
-    "low": 25,
-    "rainChance": 86,
-    "condition": "Drizzle",
-    "fetchedAt": "2026-12-17T03:03:22.409Z"
+    "low": 26,
+    "rainChance": 73,
+    "condition": "Light drizzle",
+    "fetchedAt": "2026-12-18T01:57:52.097Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,82 +34,96 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-12-16T16:00:01.000Z"
-        },
-        {
-          "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5",
-          "source": "VentureBeat",
-          "publishedAt": "2026-12-16T16:00:00.000Z"
-        },
-        {
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3BwTW9WMmNRR0d5ZkJyb1o2LTlUTzJTMUlVODdkbnJDRG1VS29FY0RmOFhQZG5rT2FPa2U3YVRWc0NMTGZPWEpBTHUyRDRpSE42NXJKUFJhdUpNeEgxOVU4S2VNcFlMa09URFBsMkRFUnJGZjhXaEo2cG84c2lnOG11cXF1R2ZfamE4SU1zQ0FYLWs2d3FXR25fSVBiZWN6b0x5eUdEdTl3MGx2QWJyTWVFNGdRRlNiUWllMDIzTXAwNUdV?oc=5",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5",
           "source": "TechCrunch",
-          "publishedAt": "2026-12-17T00:21:58.000Z"
+          "publishedAt": "2026-12-17T18:29:37.000Z"
         },
         {
-          "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94OHdPU0lqMWotTHhvMTd4cDJBRmRvREhvUUIwNEFOLXUxSFhhSVhLb0k1d3JVTXk3V2I5Y250WUdkbzR6MEFCLVRLZEVvbFpLc0o3UG9PQ1JVaFYtOVZCWTVpY1BOYWZfWDFBek9vMkNhR1dGNVBzdk5n?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-16T16:54:35.000Z"
+          "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-17T22:14:09.000Z"
+        },
+        {
+          "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-17T18:00:01.000Z"
+        },
+        {
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhnRWxvZXFBMkdKeXpZLW1Sc1ZTZlc2cnkzb05PeTV5dWVwSFFaRTF2dzZsVTZ6eTNRN3Z3RGZjak9TWTdaMUlmWnU4dy1MYUtRTUpCYlBHSWlibDhDLUYyWkhiVWZFUU94RW5rcU1uWTdHdDg4Q2tua0VvTnp1MllyczhJWWM2dUxtOUlST05tcjJtRHZXWExmaWZ1M2s?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-17T18:00:08.000Z"
         }
       ]
     },
     {
       "topic": "AI Dev Tools & Releases",
-      "items": []
+      "items": [
+        {
+          "title": "Molmo 3 Architecture & vLLM Plugin: Text-Free Pointing, Side Channels, and 4B vs 8B Benchmarks",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zbzd1dkxzbTZlSGRyMmY0U0pzaDE4eGFLaldyUjFDQU12SGZuZXFaeXV1N2JZWjdVWEVrMUIzVlNJVmRCQ1lFd3lOaGdvNkV1cXBseFVKbXVmams5WTRwQW92YjN6MmEwb05sWmR3VXp0aFZ3?oc=5",
+          "source": "GitHub",
+          "publishedAt": "2026-12-16T16:00:00.000Z"
+        }
+      ]
     },
     {
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
+          "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-16T23:00:45.000Z"
+          "publishedAt": "2026-12-16T12:47:00.000Z"
         },
         {
-          "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
+          "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-16T22:58:44.000Z"
+          "publishedAt": "2026-12-14T11:06:00.000Z"
         },
         {
-          "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+          "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-16T22:28:54.000Z"
+          "publishedAt": "2026-12-17T23:29:58.000Z"
         }
       ]
     },
     {
       "topic": "AI Deals, Funding & Pricing",
-      "items": []
+      "items": [
+        {
+          "title": "Databricks' valuation soars to $236 billion as investors chase AI growth",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-16T13:41:00.000Z"
+        }
+      ]
     },
     {
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "title": "Global post-election report",
+          "url": "https://openai.com/index/global-post-election-report",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-16T00:00:00.000Z"
+          "publishedAt": "2026-12-17T17:00:00.000Z"
         },
         {
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "url": "https://openai.com/business/customer-stories/perfectted",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-16T00:00:00.000Z"
+          "publishedAt": "2026-12-17T00:00:00.000Z"
         },
         {
-          "title": "Preserving human understanding in the age of superintelligence",
-          "url": "https://openai.com/index/preserving-human-understanding",
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-14T12:00:00.000Z"
+          "publishedAt": "2026-12-14T18:00:00.000Z"
         }
       ]
     },
@@ -117,16 +131,10 @@
       "topic": "Google DeepMind Official",
       "items": [
         {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
           "source": "Google DeepMind Official",
-          "publishedAt": "2026-12-16T20:03:38.000Z"
-        },
-        {
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "source": "Google DeepMind Official",
-          "publishedAt": "2026-12-16T16:00:35.000Z"
+          "publishedAt": "2026-12-15T09:55:26.000Z"
         }
       ]
     },
@@ -134,16 +142,16 @@
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "Hugging Face Memo Series",
-          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-16T12:20:44.000Z"
+          "publishedAt": "2026-12-17T22:51:03.000Z"
         },
         {
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-16T00:00:00.000Z"
+          "publishedAt": "2026-12-17T19:24:18.000Z"
         }
       ]
     }
