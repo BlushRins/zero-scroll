@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-20T01:42:40.709Z",
-  "dateLabel": "Sunday, December 20, 2026",
+  "generatedAt": "2026-12-21T01:52:11.421Z",
+  "dateLabel": "Monday, December 21, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 30,
-    "feelsLike": 34,
-    "high": 34,
-    "low": 27,
-    "rainChance": 7,
-    "condition": "Overcast",
-    "fetchedAt": "2026-12-20T01:42:40.972Z"
+    "currentTemp": 29,
+    "feelsLike": 33,
+    "high": 32,
+    "low": 26,
+    "rainChance": 42,
+    "condition": "Light drizzle",
+    "fetchedAt": "2026-12-21T01:52:12.561Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Google launches Gemini Helium AI model that can cut coding costs",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5",
           "source": "CNBC",
-          "publishedAt": "2026-12-18T16:00:01.000Z"
+          "publishedAt": "2026-12-21T01:20:00.000Z"
         },
         {
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-19T20:05:57.000Z"
-        },
-        {
-          "title": "Anthropic expands Claude safeguards on AI research",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-19T05:19:09.000Z"
+          "publishedAt": "2026-12-21T00:34:20.000Z"
         },
         {
-          "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5",
-          "source": "VentureBeat",
-          "publishedAt": "2026-12-18T19:19:44.000Z"
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-20T18:14:56.000Z"
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5",
+          "source": "The Verge",
+          "publishedAt": "2026-12-20T11:59:15.000Z"
         }
       ]
     },
@@ -63,22 +63,16 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "Perplexity's new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ERVUtSHdvUHJlS1lqdHUwZGlfMEdObUtTdTNnM0J6LXExS2ZITFAtLXZRTW1rR3F6bXJ6QjY3QnduUzJlektQbXpONWJ1ZEpBVVdoeGs0RmZVS0szNWpweGxLS05kVXBDMmVn?oc=5",
+          "title": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREpMTThBYkVZWVdncjVfNlJyQzFab3Y2LV9GUDQxbHBBQXpmTG9MMHhCNnhiTlAyMUFkM3M4V2xNMHRPbGs0cGhISkJ1ZWVLMEpXN0dudEozcDFWdXBVQVlsRmZaalp1cXhHN1gxTXdmd3hlQXNCUlZsSFNoM3NrOXFZR1FtSl9KQ3RLeWk2ME1WZHBsOUF5b3JsQ0RPSGRRaDkySFFPbjlLQml5SUVCZXUwX0pNUHNDVndMTHllWHNpVC1QNGdhQWRtdUdXN1U4MkE?oc=5",
+          "source": "VentureBeat",
+          "publishedAt": "2026-12-20T22:06:47.000Z"
+        },
+        {
+          "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TbEJhdVBjT1RRU01aUGZrU3JZWXdtNmFQc2pkcG9QendoaV9Oc3JtcG8wVEtNYnQyNHhEazNTNTQ0aW45RlNjd0dnRmVSdFZZYi12bG5zUGJ3VVgwbjF1cg?oc=5",
           "source": "The New Stack",
-          "publishedAt": "2026-12-18T16:05:16.000Z"
-        },
-        {
-          "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXd2YjAzUjRVc1BRUkN0OXNjQnNDWWVqY1dOdVpla0VEYWt6LWNDM1c4N2xGRWphTmNUR0Q1enNqWTA2OTM4VmgtdlEzRDRRek5WVW04ZnYtX0dCdmQ0WnkxUElqUmFVQmdqSWh0NjIwNTBCTDlQZjVRNEpCU2YwQnctaHNLNUV5dGgyeEQxTDQ3Zi1JOXhV?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-18T10:39:24.000Z"
-        },
-        {
-          "title": "INTELLECT-4 Benchmarks: 284B RLM Architecture, Harness Tax, and vLLM Setup",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxSWp2NmdNRHVSVndkamlTZzNIdXFJSjBaa0k5XzJDYlBBVTh4T0luSUphenh3aHdnUjUwMWJsNlc0WVFwMGVfa0pxZHhjN1BYZEdwYmJOY2JUWmltRmFSdzZENHBxLVpNUlVqV244bVQ?oc=5",
-          "source": "GitHub",
-          "publishedAt": "2026-12-18T16:00:00.000Z"
+          "publishedAt": "2026-12-19T08:00:00.000Z"
         }
       ]
     },
@@ -86,22 +80,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-18T06:14:56.000Z"
+          "publishedAt": "2026-12-16T22:11:43.000Z"
         },
         {
-          "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-18T21:13:51.000Z"
+          "publishedAt": "2026-12-20T22:33:00.000Z"
         },
         {
-          "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
+          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-17T19:33:33.000Z"
+          "publishedAt": "2026-12-17T00:39:00.000Z"
         }
       ]
     },
@@ -113,22 +107,22 @@
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "OpenAI Official",
           "publishedAt": "2026-12-18T00:00:00.000Z"
         },
         {
-          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "url": "https://openai.com/business/customer-stories/qodo",
+          "title": "How teams across MIXI build software with Codex",
+          "url": "https://openai.com/business/customer-stories/mixi-codex",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-18T00:00:00.000Z"
+          "publishedAt": "2026-12-14T00:00:00.000Z"
         },
         {
-          "title": "Market beyond your means",
-          "url": "https://openai.com/index/market-beyond-your-means",
+          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-18T00:00:00.000Z"
+          "publishedAt": "2026-12-14T00:00:00.000Z"
         }
       ]
     },
@@ -140,16 +134,16 @@
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-          "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-17T17:52:43.000Z"
-        },
-        {
-          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "url": "https://huggingface.co/blog/smolswarm",
           "source": "Hugging Face & Open Weights",
           "publishedAt": "2026-12-17T00:00:00.000Z"
+        },
+        {
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "source": "Hugging Face & Open Weights",
+          "publishedAt": "2026-12-15T00:00:00.000Z"
         }
       ]
     }
