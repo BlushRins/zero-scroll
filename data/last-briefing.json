@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21T01:52:11.421Z",
-  "dateLabel": "Monday, December 21, 2026",
+  "generatedAt": "2026-12-22T03:42:26.008Z",
+  "dateLabel": "Tuesday, December 22, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 29,
-    "feelsLike": 33,
-    "high": 32,
-    "low": 26,
-    "rainChance": 42,
+    "currentTemp": 31,
+    "feelsLike": 34,
+    "high": 31,
+    "low": 25,
+    "rainChance": 27,
     "condition": "Light drizzle",
-    "fetchedAt": "2026-12-21T01:52:12.561Z"
+    "fetchedAt": "2026-12-22T03:42:26.121Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-12-21T01:20:00.000Z"
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-12-21T22:46:57.000Z"
         },
         {
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmo1d1BIcXc3U2h5VnBpRjU0ZXBPTlFQWElRejROdW8xWnpqazNaRGJkX19nUVRFQ1ZMZFZSem5LVUkxTE9IekRzbFlJaF9ZMmJFRmVQX19HT3dJTVo1enN5OVpOM0QyZVpOMmowY2Z2MHBtOU9SVkxWblJ2aDdkWXloUlRpdWtTQ25kTzY1SXlkdTdmUGFiMDFtb01uWGd4VEZTVmk1UWY3WkNxc2RzZDJMN3lyMjlNczcteU1RRVE?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-21T16:42:11.000Z"
+        },
+        {
+          "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-21T00:34:20.000Z"
+          "publishedAt": "2026-12-22T03:05:51.000Z"
         },
         {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
           "source": "CNBC",
-          "publishedAt": "2026-12-20T18:14:56.000Z"
-        },
-        {
-          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5",
-          "source": "The Verge",
-          "publishedAt": "2026-12-20T11:59:15.000Z"
+          "publishedAt": "2026-12-21T19:30:01.000Z"
         }
       ]
     },
@@ -63,16 +63,10 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "Meta’s Muse Glimmer 1.5 brings offline AI coding agents to a 32GB MacBook Pro and high-end Windows PCs",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREpMTThBYkVZWVdncjVfNlJyQzFab3Y2LV9GUDQxbHBBQXpmTG9MMHhCNnhiTlAyMUFkM3M4V2xNMHRPbGs0cGhISkJ1ZWVLMEpXN0dudEozcDFWdXBVQVlsRmZaalp1cXhHN1gxTXdmd3hlQXNCUlZsSFNoM3NrOXFZR1FtSl9KQ3RLeWk2ME1WZHBsOUF5b3JsQ0RPSGRRaDkySFFPbjlLQml5SUVCZXUwX0pNUHNDVndMTHllWHNpVC1QNGdhQWRtdUdXN1U4MkE?oc=5",
-          "source": "VentureBeat",
-          "publishedAt": "2026-12-20T22:06:47.000Z"
-        },
-        {
-          "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TbEJhdVBjT1RRU01aUGZrU3JZWXdtNmFQc2pkcG9QendoaV9Oc3JtcG8wVEtNYnQyNHhEazNTNTQ0aW45RlNjd0dnRmVSdFZZYi12bG5zUGJ3VVgwbjF1cg?oc=5",
+          "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMzhlU2M2UmhlSThsNzNpLVNBeGlsYld5Zm42V2J5MmR1bXNDZ3ZqYVFRdm15dmt3QXY4Xzc3TFk1Qlo4TXoxSGx4YmY5ZUNPX0dGQmYwdUtMMl9OcnU4?oc=5",
           "source": "The New Stack",
-          "publishedAt": "2026-12-19T08:00:00.000Z"
+          "publishedAt": "2026-12-21T20:01:02.000Z"
         }
       ]
     },
@@ -80,22 +74,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+          "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-16T22:11:43.000Z"
+          "publishedAt": "2026-12-21T22:46:30.000Z"
         },
         {
-          "title": "US Senate passes export-control legislation amid Nvidia concerns",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+          "title": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-20T22:33:00.000Z"
+          "publishedAt": "2026-12-21T13:51:23.000Z"
         },
         {
-          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+          "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-17T00:39:00.000Z"
+          "publishedAt": "2026-12-17T03:08:00.000Z"
         }
       ]
     },
@@ -107,22 +101,22 @@
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "From better models to faster inference with Etched",
-          "url": "https://openai.com/index/faster-inference-with-etched",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-18T00:00:00.000Z"
+          "publishedAt": "2026-12-21T14:00:00.000Z"
         },
         {
-          "title": "How teams across MIXI build software with Codex",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-14T00:00:00.000Z"
+          "publishedAt": "2026-12-21T06:00:00.000Z"
         },
         {
-          "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-14T00:00:00.000Z"
+          "publishedAt": "2026-12-21T05:44:00.000Z"
         }
       ]
     },
@@ -134,16 +128,16 @@
       "topic": "Hugging Face & Open Weights",
       "items": [
         {
-          "title": "SmolSwarm: learning to collaborate through self-distillation",
-          "url": "https://huggingface.co/blog/smolswarm",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-17T00:00:00.000Z"
+          "publishedAt": "2026-12-21T18:12:39.000Z"
         },
         {
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "url": "https://huggingface.co/blog/phonon-small",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
           "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-15T00:00:00.000Z"
+          "publishedAt": "2026-12-21T17:08:49.000Z"
         }
       ]
     }
