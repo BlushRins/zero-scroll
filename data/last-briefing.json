@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-23T03:07:56.589Z",
-  "dateLabel": "Wednesday, December 23, 2026",
+  "generatedAt": "2026-12-24T03:01:45.201Z",
+  "dateLabel": "Thursday, December 24, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 32,
-    "feelsLike": 35,
-    "high": 33,
+    "currentTemp": 33,
+    "feelsLike": 38,
+    "high": 35,
     "low": 26,
-    "rainChance": 47,
-    "condition": "Overcast",
-    "fetchedAt": "2026-12-23T03:07:56.717Z"
+    "rainChance": 24,
+    "condition": "Light drizzle",
+    "fetchedAt": "2026-12-24T03:01:45.626Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-22T21:06:29.000Z"
+          "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-23T04:18:00.000Z"
         },
         {
-          "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
+          "source": "The Verge",
+          "publishedAt": "2026-12-23T16:07:21.000Z"
+        },
+        {
+          "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5",
           "source": "The Guardian",
-          "publishedAt": "2026-12-23T00:48:00.000Z"
+          "publishedAt": "2026-12-21T21:25:00.000Z"
         },
         {
-          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-21T18:05:35.000Z"
-        },
-        {
-          "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbzE1MEZwSUkzMGIxSExPRjNEXzZfakxVS01WTnpKaldtMkNHVjg5QWJJNXV5N09UX2JKbmJ5M05yRFpLN2phek5rcXVLRHVYQ09jb2QxU3QzQ2FIaDRRZlRoMnliQ1p3WFktWWgxRUJhajFyRkhuVG9XMXVzVHhYVGdIdVpHMjh6aE9r?oc=5",
-          "source": "The Guardian",
-          "publishedAt": "2026-12-22T15:34:00.000Z"
+          "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVm5LaFBPaWJ5ODVkaFVMRUZhQ3pxT19GdW5aV3pSOVZ6U1NWbWtSaTBSWVVpalY1VC1KSlBsNFZnMVl1SGJlU01FX2dpNTFFUDlGdzNrdGNQZ1VfdVhBRDlPRnJUSlZPT0JmdjFKeVdRTnVaY3dJOGtTTkRIcWg2SWluVjE2cGVXdGw0Z2daV3hPTzZyVTJkOWIxRzNLVGR0aDFZNElibHV4bGhxbGRqM3FBYw?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-12-23T11:25:58.000Z"
         }
       ]
     },
@@ -63,92 +63,55 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVlucGVRb0FFWHc2d2tNNXdqdEtHSFJDLThiOW1JcjhWV1BrQ1ZXZEJzVXZJVFlxbUlQdXVlQ1BKRjVFWV81akc3MV90T043eldpbUdCZXI5RVh3LWZRQl9nSEdrZXlyNVF3WkNKbVpmRzBqTktEUG1veGNyVE9rNFoyMzdPWTAwUlhhSDdteHltaFdzVTJRQi1MVDk?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-22T16:41:50.000Z"
-        },
-        {
-          "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBELUFiWDB4djlzRmk5NEdrQkFZRFdsM2syVFh6VGVwaV9CRHp3RnBob1N3WjR5U1NDSTgyOFhMajRYSnM3Mzdrd25CTzdvSTZzbXQwbXJ0blFnOUM2b1RiaTFoVUUzd3NN?oc=5",
+          "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xRGtuRng4dmQ5dlhtUThTSENOUTFZZEw2NDhsQ0Y1VDlLangxa3pVMFJGODBKbno2MTBVVXRXSFhjdkZxNk9UYmd3X3JuVzhyWUhpNkRyQW8xRjY3alFXUVhXMjhZV2dobkgzYnJiMktnbFE?oc=5",
           "source": "The New Stack",
-          "publishedAt": "2026-12-22T18:36:08.000Z"
+          "publishedAt": "2026-12-22T17:21:57.000Z"
         },
         {
-          "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHhHUUhIMExDN0dKOWFFZ0RmZ3dMMGVwbnhZT2k3VXVuczBCZ3BBRE1zUDA3b0sxR2pKVGVfbTRjZmhqZVhNZ2V3RmUtNUlOMktPN1BnbFZIaUtLVGt0MzZWUVl6eU0tQUsyQ3E2MnBhOVpoajJTa3FxalZNVjEyeDlpaFlYQW4zZmVZNEU3Qzk5MV91eWFQTnVRZkRiVXBnQ2w0dDk0MzFmU28zY25GTXp6UkNMRUV1ZzBqUg?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-22T20:07:51.000Z"
-        }
-      ]
-    },
-    {
-      "topic": "Verified AI Leaks & Early Reports",
-      "items": [
-        {
-          "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-22T16:00:49.000Z"
+          "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMlV6NjFsdDFPclJULUNYdnd5ZTY2dGdiVDBFUFBCcFpHZUdJNDdzVjJrM0RPN1Uta28wSXBmWEluVzJ3c0RyRVg5aFpBYmtMRHlFdThrV3ZaRVpuU2dXTnhzS3BWRnA3TVZPQnphY0VRaTZQV1pWWWNQWW1HWGl0U2Z4azVFaHhfR1o3MmtWVXhaYmhaLW1LSkJCUUE0WWZY?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-12-22T09:40:04.000Z"
         },
         {
-          "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-22T10:31:09.000Z"
-        },
-        {
-          "title": "PODCAST: Rogue AI agents, Gaza strikes, Meta settlement (updated)",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjN0Z1ZUVHN4cGFuRmVPYllhWTI0eGVnbTNSVjhCTlFqNVNrWjBhODJRcTdSS0hReEZEc3NGd2E2MEZpNFk2dHY4eXZZWU1fOHpNSjFEdGprdW5kNHNfcmV1NW5yaTdXWDFsdlowZE0zT0RWMWVIZnBDa3ZZUVk4TGg1NzV1RndNUUloZ0p1cHNmWWJkTlk1ZU9yZUNqdFBqb2xkSFNScw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-22T09:09:35.000Z"
+          "title": "Coding Agent on Windows: WSL2 vs Git Bash & /mnt/c Benchmarks | AgentsPulse",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uT1I5eHlVcG05Vk5EbVEyQ1RDcnV4TWZ3LVZTem0xTXJKeUVkbkxMNURUMnE5eFp5TU5ObmhpdzJTenBEYzJDRWVMc2ZkV2dvVWRQeXh0cUJqbUpuTkdRUXo3dlhkeUdyZzFmT3YxUGE1dw?oc=5",
+          "source": "GitHub",
+          "publishedAt": "2026-12-22T16:00:00.000Z"
         }
       ]
     },
     {
       "topic": "AI Deals, Funding & Pricing",
-      "items": [
-        {
-          "title": "Israel signs $780 million deal with Nebius for AI computing power",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3BpelRxX2Joanp5YlJIZWxEMHFjWEFiQ0JrWFA2RnZoMlhZeWpvZlBKVUY2TVA3dnVGU1JzbnJtRjlZNW5tbkFPdXB2Y1d1cHNDTzhpVlFGNXlhTFFSWnM3SGhxSkhEWGswMzNDQ2NSY0Y5d0RjNXB4REFYZlFIWkVVN0FaMUZUb2FrM05nV2RNTW54Tm1GZmpmajZBZVo0SEY0ejMyRjBHWHROY0Z6N2gzeHE?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-22T12:28:33.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "topic": "OpenAI Official",
       "items": [
         {
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "title": "Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-22T19:00:00.000Z"
+          "publishedAt": "2026-12-23T00:00:00.000Z"
         },
         {
-          "title": "An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-22T12:00:00.000Z"
+          "publishedAt": "2026-12-23T00:00:00.000Z"
         },
         {
-          "title": "Opening an OpenAI Office in Canada",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
           "source": "OpenAI Official",
-          "publishedAt": "2026-12-22T00:00:00.000Z"
+          "publishedAt": "2026-12-21T00:00:00.000Z"
         }
       ]
     },
     {
       "topic": "Google DeepMind Official",
-      "items": [
-        {
-          "title": "Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "source": "Google DeepMind Official",
-          "publishedAt": "2026-12-22T14:02:46.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "topic": "Hugging Face & Open Weights",
@@ -156,5 +119,7 @@
     }
   ],
   "readLater": [],
-  "warnings": []
+  "warnings": [
+    "News: Verified AI Leaks & Early Reports: HTTP 429"
+  ]
 }
