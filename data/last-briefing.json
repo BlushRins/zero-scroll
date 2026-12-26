@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-25T02:54:46.615Z",
-  "dateLabel": "Friday, December 25, 2026",
+  "generatedAt": "2026-12-26T02:47:07.483Z",
+  "dateLabel": "Saturday, December 26, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 32,
-    "feelsLike": 37,
-    "high": 33,
-    "low": 27,
-    "rainChance": 59,
+    "currentTemp": 31,
+    "feelsLike": 35,
+    "high": 32,
+    "low": 26,
+    "rainChance": 83,
     "condition": "Light drizzle",
-    "fetchedAt": "2026-12-25T02:54:46.676Z"
+    "fetchedAt": "2026-12-26T02:47:07.596Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -35,27 +35,27 @@
       "items": [
         {
           "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-24T05:08:11.000Z"
-        },
-        {
-          "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-24T11:46:27.000Z"
-        },
-        {
-          "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-24T19:09:46.000Z"
-        },
-        {
-          "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2N6bkFBUE9ScjZjZURBRFBmX25NSU03OG9Fb2YwcDUybHFtNkNYMjJsaFBlelpVcHF2cFVzM2pRTWx3MVBKandERnVHTnQwTDB6NVhVYnNHYVZyUWxKVnZZaE5lMmtnWnhobF80YjBIeVRhTks1M1hGQkV4ZG1ObjR0Z2Jxb2pQaEZQNWpmekhsMGhaZXVkUjJjdDdBa092V2J3WW5YcmtRN0NYTnpJLV9ia0ZodTd5ZHlPWVluM2d0TWxZSkpWWHZKcmFJRFI2ekFna0E3eGJnTTJXRGc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODZnXzRuYi1SbXJxSjQ3dnpLVWQxSllHU19fc2QzNVA2WkYzWlp3ZVNPYUlnamhJMlJ0X2U5N05ZY0Q0eHNTQjBnaDlpNUJDWjV3dVk2ZXdZVmJzbmhGSGQyWGlpTUNid2NWYlpWd01BUWJKTmNoUXBmclE2UWI1Y0tDUlRuOVZZa3JLSHVxcjFfVlZTTjRpeTRkN1FCNWY5a3lWcXk2azBNTm_SAbABQVVfeXFMTWFOTXhja1dyWXA5NVc1eFRPU3NCN05RRVZkNzVnZng2U2pWZ1p1LWVYVHFGNTY2QlhpbC1od0stTzlQOFJ1QzExaG9hNXhPZEZKaC02elZGdWctVTVxTmRBRE1hbk91Y2ljVkk4dExETTVwT0lia1J1X19RRWNjSEEtalRuVm8yM1JvSEpuMGF3WTBJMWZfUEh5Q0lMMWN6Tkc2cmlLa3FWSUNjUXpVT08?oc=5",
           "source": "CNBC",
-          "publishedAt": "2026-12-24T19:45:08.000Z"
+          "publishedAt": "2026-12-24T13:10:13.000Z"
+        },
+        {
+          "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
+          "source": "The Guardian",
+          "publishedAt": "2026-12-25T17:26:00.000Z"
+        },
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-24T22:32:42.000Z"
+        },
+        {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5",
+          "source": "The Verge",
+          "publishedAt": "2026-12-24T10:50:37.000Z"
         }
       ]
     },
@@ -63,16 +63,16 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOekZHUUJsU2RYbGJKak5lSzBuNzVxZ08wTGhncl9KQVFYR0FLWHhONzN1Y0N6SWNoVV9HNVExLUMyS21WZUF3UVh5Q2I2b1p3WjNJWVJXOVZOYU9BOHR1M0xMN25GNlZ4S3RJeHhyQ3pZWlA0aFRuNERGbDAwbk5yQkNjVG9XaWNld2pHZXk5M1V5NmdFM0ExZ2UySVNCclNQM1BtbXNERVk?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-24T15:01:33.000Z"
+          "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kd01ERjM0N0lVTEZkdXpJRF9WUGh3X1F1a2NFcUdQbzliZzFydjUzRXJlVGs1bDlwcGFzcGJhYXpoRHVlYW1YbUdIc0lnVHdrOElXRXVYeWViQQ?oc=5",
+          "source": "The New Stack",
+          "publishedAt": "2026-12-25T20:11:22.000Z"
         },
         {
-          "title": "SubQ Savant 1.5 Benchmarks: Cost, Latency & Claude Code | AgentsPulse",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11Q3F4a3NxeUk2ZmNrcWw4cjJBNmY1M1luU0JqMV8weGRILW44VzFjUzlPeHBfTlVTcW5XYUZTWDRlMEpRU3kwYXhJMFhZOFY2MFlIbVFYcWRiZTA3bGRkbFlzMXM5YUJyY0NNOHBXSzVBazNzdWc?oc=5",
+          "title": "AI Data Apps Benchmark: Claude Code vs Codex, Snowflake & Gemini | AgentsPulse",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuQmxpMmtxMDc1NUNtN0FZbk9Lci14TDlrQXh1eXM0TFVmRThTMHNJUDN3Y1ZxeUIyZUljM00zSjNGaDJNT3ZyeTk4ZW5GZ2h1dDdycWYxVmV6bm5JSWpjdmJhOHpwd2Nydi00X19qd3Q?oc=5",
           "source": "GitHub",
-          "publishedAt": "2026-12-23T16:00:00.000Z"
+          "publishedAt": "2026-12-24T16:00:00.000Z"
         }
       ]
     },
@@ -80,22 +80,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5",
+          "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-22T05:12:00.000Z"
+          "publishedAt": "2026-12-22T20:48:54.000Z"
         },
         {
-          "title": "How a new US bill aims to limit chip access for China's AI giants",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
+          "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-22T08:00:00.000Z"
+          "publishedAt": "2026-12-23T17:47:00.000Z"
         },
         {
-          "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-21T19:39:43.000Z"
+          "publishedAt": "2026-12-22T19:35:37.000Z"
         }
       ]
     },
@@ -105,20 +105,7 @@
     },
     {
       "topic": "OpenAI Official",
-      "items": [
-        {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "source": "OpenAI Official",
-          "publishedAt": "2026-12-21T00:00:00.000Z"
-        },
-        {
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI Official",
-          "publishedAt": "2026-12-14T00:00:00.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "topic": "Google DeepMind Official",
