@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-26T02:47:07.483Z",
-  "dateLabel": "Saturday, December 26, 2026",
+  "generatedAt": "2026-12-27T02:18:07.921Z",
+  "dateLabel": "Sunday, December 27, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 31,
-    "feelsLike": 35,
-    "high": 32,
+    "currentTemp": 28,
+    "feelsLike": 32,
+    "high": 30,
     "low": 26,
-    "rainChance": 83,
-    "condition": "Light drizzle",
-    "fetchedAt": "2026-12-26T02:47:07.596Z"
+    "rainChance": 74,
+    "condition": "Drizzle",
+    "fetchedAt": "2026-12-27T02:18:08.024Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODZnXzRuYi1SbXJxSjQ3dnpLVWQxSllHU19fc2QzNVA2WkYzWlp3ZVNPYUlnamhJMlJ0X2U5N05ZY0Q0eHNTQjBnaDlpNUJDWjV3dVk2ZXdZVmJzbmhGSGQyWGlpTUNid2NWYlpWd01BUWJKTmNoUXBmclE2UWI1Y0tDUlRuOVZZa3JLSHVxcjFfVlZTTjRpeTRkN1FCNWY5a3lWcXk2azBNTm_SAbABQVVfeXFMTWFOTXhja1dyWXA5NVc1eFRPU3NCN05RRVZkNzVnZng2U2pWZ1p1LWVYVHFGNTY2QlhpbC1od0stTzlQOFJ1QzExaG9hNXhPZEZKaC02elZGdWctVTVxTmRBRE1hbk91Y2ljVkk4dExETTVwT0lia1J1X19RRWNjSEEtalRuVm8yM1JvSEpuMGF3WTBJMWZfUEh5Q0lMMWN6Tkc2cmlLa3FWSUNjUXpVT08?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-12-24T13:10:13.000Z"
+          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM244QVFab01uVHB3OTFtN1dZeEphWE9zdEo3R2M2U1IzeTcySnZuYXd4QjVVSmpSVnQ0OEJkeGpBMGl3NzAxU0pvRUdtdU9Ya0ZIR2k3RTI0UktYSEtjcmxoY3BLWmJFQmk1TEdCdW1Id2VvWXRpNFBNTDhqWGJuTTU1Nmc3Qms5VTJLa2ZwaDNSYWNqU3hOamZ2QVJuU3ZwSkZRNE1zOA?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-12-26T19:10:36.000Z"
         },
         {
-          "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
-          "source": "The Guardian",
-          "publishedAt": "2026-12-25T17:26:00.000Z"
-        },
-        {
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkw3bVVoVDlLdGxqT0JJN01JWnZ5YXFiZVdoNmZBNVNuS2hzMzBhSTQwOVZNY3ltUGswUXQyX1R3OUkyUm5qOUp2UC1RaHFIckJZeGJHZ1p5UG1sRWZoeTFzZTlTUmJTYS1hNm9SR1o3UVA1VzdvX2JxSXQ4Wnoyb3RfZmUxWFdKeFZKSjJUYWE?oc=5",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
           "source": "TechCrunch",
-          "publishedAt": "2026-12-24T22:32:42.000Z"
+          "publishedAt": "2026-12-26T18:25:12.000Z"
         },
         {
-          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamt2ZncxSUNIYnpGVGpFeXJVbTFPbkFya2VISDFoS25XN3pqODZ0aEw2dDA1RU00NkJKSHZiU0Jaek1FM2g5UGNIdGdtSWZPZ1pMUTNSdnExWUpjVW9fUWQ1akJPSDk1UFZtTmpGSndtLTlTaTV0ckEzaU16M21KZmpoN0phdDBaejczYnJLM3hzd1gybi1CT3k2TGFqRWVpWHZxekM2OA?oc=5",
-          "source": "The Verge",
-          "publishedAt": "2026-12-24T10:50:37.000Z"
+          "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVTh1VVdsLWJIVWdvX1hJNTVfZEZOZjlqY2dIekRTRXFtcHVEN0dHWTBrWEdoYlAxOU9LR05TTE54WDVhZ0x6OURIZkl1MmU0eVNJQ1NXWTJOUVJ1b1QwaHlSdzFCbFJvdUZwa1IyQnRMUUZxWDRMODFWU0xHYnlqRHIzUVJhNnYxQjFQSWhEVEwzc3R2ODlQWmdn?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-12-26T09:34:13.000Z"
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-24T15:00:00.000Z"
         }
       ]
     },
@@ -63,16 +63,10 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kd01ERjM0N0lVTEZkdXpJRF9WUGh3X1F1a2NFcUdQbzliZzFydjUzRXJlVGs1bDlwcGFzcGJhYXpoRHVlYW1YbUdIc0lnVHdrOElXRXVYeWViQQ?oc=5",
-          "source": "The New Stack",
-          "publishedAt": "2026-12-25T20:11:22.000Z"
-        },
-        {
-          "title": "AI Data Apps Benchmark: Claude Code vs Codex, Snowflake & Gemini | AgentsPulse",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuQmxpMmtxMDc1NUNtN0FZbk9Lci14TDlrQXh1eXM0TFVmRThTMHNJUDN3Y1ZxeUIyZUljM00zSjNGaDJNT3ZyeTk4ZW5GZ2h1dDdycWYxVmV6bm5JSWpjdmJhOHpwd2Nydi00X19qd3Q?oc=5",
+          "title": "AI Coding Agent Debugging Ruby: rdbg Batch Mode & Rake Fix | AgentsPulse",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OdTJFMVBLZVVPbFd0aFdWWVctUFozZ1J1Z2wwNDJ0dDAtNHlvWk5LWHQ4Q084ZGFsNFhvY0FaMVhNOVJBTW4wb19LQlJ2WVBPTkFKRE93Y1FXeWl3RjNxeFllWHhOUzE1RENraHR4LWlpV1lLMXpvMXFmNA?oc=5",
           "source": "GitHub",
-          "publishedAt": "2026-12-24T16:00:00.000Z"
+          "publishedAt": "2026-12-25T16:00:00.000Z"
         }
       ]
     },
@@ -80,22 +74,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
+          "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-22T20:48:54.000Z"
+          "publishedAt": "2026-12-21T19:21:48.000Z"
         },
         {
-          "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-23T17:47:00.000Z"
+          "publishedAt": "2026-12-25T06:03:00.000Z"
         },
         {
-          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+          "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-22T19:35:37.000Z"
+          "publishedAt": "2026-12-23T07:34:51.000Z"
         }
       ]
     },
