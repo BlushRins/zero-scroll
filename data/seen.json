@@ -1,16 +1,6 @@
 {
   "version": 1,
   "urls": {
-    "https://news.google.com/rss/articles/cbmivwfbvv95cuxqsho5vjlhr1l4ukdcsmfgnud6wvlznxlwzxl6yk5oyufntm9isc1zswdmbi1az3r1b1q3bxhpaxvosxrany1hcwdswhdcd2rfvgx6wlhyn25pzxi4q2xhwgpqvkjyn2mwtk1ma2nernbkthhbuxphsellefdwdepvzfzzcwhxmm1quevpehrysxczyxnjeljtuwthdekxsgpud2nxev90r0vjtxvktme4u0jrzwvrm1rfumt3ughibw": "2026-11-27T04:50:02.874Z",
-    "https://news.google.com/rss/articles/cbmihafbvv95cuxpbwxtswdkclhvm25lm250exk0v3aywhl5vu82ohdetgpvohbnehvwr0tkm1jivulmnnprzhzux2o5bfctvu16ovctadvfm0rutwxlzxladmfdsjdjmupklvhix3dryvhrtvrdtupud0r6ru1nywx3telcwmlksndmtjdwteq": "2026-11-27T04:50:02.874Z",
-    "https://news.google.com/rss/articles/cbmipafbvv95cuxqcm1fbvjenmfgzu81bgr4wxvfedmwdwday0xnbmvbn3hmaxvvevbleljxt3dubnroynvkm2ncrxrfcffvmgntz0flm3c5lwt1wuvgclqzy1zjtvbcr2d2dxozsxrqn0vim1nsv0d2yvjlrjjprnlicvrnslzqeurwlwhka1v4dunvwddlzmnomnqxq1d6wlvgalnpdjvszm9pmxrzua": "2026-11-27T04:50:02.874Z",
-    "https://news.google.com/rss/articles/cbmivgfbvv95cuxpcxvqexrkckrvmdl4owjsulhwzk5qndnkzwl5mgxrswfxsmduww14qmjvtxfusfbxekdmc2lhz2h0wjy2mjdjwjdhytb6sur0ntraymvqbuvmvuiyd1njy1h2n0vdmgjonhv2mkfyb29ws1r1wvfnwkgxvmnid1g0uvhka29cs3jzuwnvmtfaztfucgj6cg1rv2pdc2nuuwrrnnrycf9umvm2cepfnedrrljsmhotukrfr2pnew93": "2026-11-27T04:50:02.874Z",
-    "https://news.google.com/rss/articles/cbmiuafbvv95cuxodlluy1jjnja0t3zbyjdac2fivfzwqlf1duhuclnlcdrfu2gxqzfoq0kzuk9rcxmxbtjvrxdpzunvm2zjtxljq1b6bjq3nmxqsmxxtmhqv2jimfphcghwq2dlsgi1vm56zuhbcgzmsddmovm2exmyvjmts19dbwjivm40u044v0dxr3hpu1nmeldkdgl6vhh0udvvcnlquevudevrv0mxs1a2unv6m2u3qldjqjv1ogpv": "2026-11-27T04:50:02.874Z",
-    "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": "2026-11-27T04:50:02.874Z",
-    "https://openai.com/business/learn/pr-scans-demo": "2026-11-27T04:50:02.874Z",
-    "https://openai.com/business/learn/deploying-daybreak-red": "2026-11-27T04:50:02.874Z",
-    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": "2026-11-27T04:50:02.874Z",
-    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": "2026-11-27T04:50:02.874Z",
     "https://news.google.com/rss/articles/cbmirwfbvv95cuxpcutiynhjufnsrkjpr2wttzl0z3riekt5dhf0q0lgamvnnjbpu0y1v19qy2p3mgc0nvlusjv6cmvtn2fyvkk1cxjsetjkmxo0ug5lrc1imu91wlcxbffwc0p0zetkcs1retvsbk1hwk1yzwpiwhmzywnxtug2yjzlyjqwbtfxvulxrdbvtdrwctfva1jsz2hcntngsehhqwdrnnncbgctuwu4d0m2cmxb": "2026-11-28T04:34:36.669Z",
     "https://news.google.com/rss/articles/cbmiqafbvv95cuxqa0fibw0xzffbulj2mgjkd0necwztrzkzukdwcfl1vnlrn2drmkpjwhpkvxliekttsno1b1rmewxjn2dtu0zls085y1zqtkpfm2jaci13rudmnfvpowtqrldaazvrx25mmexusku0smjrchjsdnzxmwjxu05mnxfzc211yzlxnzmwrtvum1k1mw5rqtdhbnrpu1p6y2hqmfe0unvbsk45ehg": "2026-11-28T04:34:36.669Z",
     "https://news.google.com/rss/articles/cbmiwafbvv95cuxncwvhatz1ve1dodl2cm9kdxrytwgwv1q4cjrsszrhog1wu3fjlutkajnvn2niv1vqnu9os0ttmkf1t1nttfritetit1v6axmzbdctrnr5x3ztbvfrdeq5nge2znloa0c4yjhzn3prbujzqtluzdzwre5snlhosjvzy1uxaxlzwtrdnm1rnmfhlxhzou40tm9ucnbkdnvfcnjtemfht21eoee1y3dtnkr3vmzxv0vhthhgswvpylnosk0": "2026-11-28T04:34:36.669Z",
@@ -380,6 +370,11 @@
     "https://news.google.com/rss/articles/cbmie0fvx3lxte1odtjfmvblzvvpbfd0afdwwvctufozz1j1z2wwndj0ddatnhlvwk5lwhq4q084zgfsnfhvy0famvhnovjbtw4wb19lqlj2wvbptkfkre93y1fxewl3rjnxefllwhhouze1renrahr4lwlpv1llmxpvmxfmna": "2026-12-27T02:18:07.921Z",
     "https://news.google.com/rss/articles/cbmizgfbvv95cuxpek81qtnkqmlpy3pev2flm0qys2xidennlw4xyun0qjvgbkrsr2twrktszy00nhhob3vquuw5c3z2zluxy2zqexq2v0g1whmwuhfvwjewtxdjmmjpa3hfc2ctm19atmdjqjjjxzlncvrbvuzfa0fichdeu0zzbg5ovkteothfwk5itef2sndcmgnlenzym1gtz01lvtzzenzubxl6ohdkmelowfg1rzqzlu55d2hwsmtzzhhpnghxsnlrzdbwuurhtjvkntfwzw": "2026-12-27T02:18:07.921Z",
     "https://news.google.com/rss/articles/cbmiuafbvv95cuxouxlpznzhnmzpm3zbtmfydzmxew94sxvjwtrtxzg3dhf4zkfxouztd190d0ffylfzwurorwronuviwudgmnv0a29gwkrwce12yxlteddszjlatgvec2f3rvnmvza3seprc2d4z3dfz19sohrtuk55mxcxv0e1am9jdkhumg1htjvqc2tadgl6ngfjrhv0z25nb29wvulncuxdsuk4bglidk5ldw9uakhwdwn6lvfix3j1": "2026-12-27T02:18:07.921Z",
-    "https://news.google.com/rss/articles/cbmiuafbvv95cuxoy3hiqjzrmfhhvxzrn3jvewhfr2d0ogxwa01ntzq1utjwcndjdvywbw13tc1mdza1wdzjmzdxq3nub1plyurnru9xanfxvmntlwu3u1o0t0tbenfucfnruhpym0pytxnwywrmmfrwvnfurtdwehdhqklytw1lnklowmeyzfg4quniagpxr1y2wenywk5tbdjgc1zoevretwrnrwrqt3r1vmnim0xfsdfqws1vz3fieu9j": "2026-12-27T02:18:07.921Z"
+    "https://news.google.com/rss/articles/cbmiuafbvv95cuxoy3hiqjzrmfhhvxzrn3jvewhfr2d0ogxwa01ntzq1utjwcndjdvywbw13tc1mdza1wdzjmzdxq3nub1plyurnru9xanfxvmntlwu3u1o0t0tbenfucfnruhpym0pytxnwywrmmfrwvnfurtdwehdhqklytw1lnklowmeyzfg4quniagpxr1y2wenywk5tbdjgc1zoevretwrnrwrqt3r1vmnim0xfsdfqws1vz3fieu9j": "2026-12-27T02:18:07.921Z",
+    "https://news.google.com/rss/articles/cbmitafbvv95cuxos2s2dvniu2j5rc1nrmnqcgvzntbomwxntu84exdrml9bwgn4dg9avkitq0c1wvj4wvzgtjhxeddrzgvasvzeawzsd1zwm042dnhmu2dxmgj3s3fddflonkutumdmefv3ynh5mdiyt3bnndhnsw5bnudpq29tthhtq2jiblnqr1hlrkcyandjukp6znfxaxntvnp3r2i4be1na0rvos02eujjexpivgpldtjvsja": "2026-12-28T02:41:57.255Z",
+    "https://news.google.com/rss/articles/cbmiqgfbvv95cuxpefrrvnf1x242we9jtkdtegtcu3biv2duwudvnznqbljrn2ribmzwohfqm1nld0fza21wvtvrqxjpwmjqrmnyaxj5adzxrjk2ovjitnhkwtjewxvwb2o3t1rbvkdmrkh4uglselfps0fyzhroejbzruyyafjyutrdrehsrks5due5ts1arxldb1bcawvxdflsshvtqnbnwetszkldrxiwc2zpdw": "2026-12-28T02:41:57.255Z",
+    "https://news.google.com/rss/articles/cbmipwfbvv95cuxpaeltd0hsrmyzevk1v3djcetsrwzicwowtw9nvk1smhzwclq3qnhsc2h6nf9ntlrmagp1cxq2uhnzduxswno5mvryqvpmsxvqrdrmzjrlwdj1azbkmzy4ttnnmeiybjhbz210seh0wxpadvddznc2szflbw5nwth1vu5heg9fuzj1ow9addrsmuhhdvzootdksuw4cxzaqwvvbljhtjvasq": "2026-12-28T02:41:57.255Z",
+    "https://news.google.com/rss/articles/cbmijafbvv95cuxqm3hgoenucw0xagxgmktumzb4el9gawv5exh5b0fdc2jkntlmytflt1rbrnlqquziz2pzcu1mcjm4bgz6thluudjmdkd6vgdxwf9wsupirk01yl9xdfnfv3y0vnbynfrhq0lseno5q2kyr0ngdnvmuuh5etk0ywnnnnc0slvotw9lc3bmrw": "2026-12-28T02:41:57.255Z",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": "2026-12-28T02:41:57.255Z"
   }
 }

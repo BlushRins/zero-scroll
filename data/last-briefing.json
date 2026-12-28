@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-27T02:18:07.921Z",
-  "dateLabel": "Sunday, December 27, 2026",
+  "generatedAt": "2026-12-28T02:41:57.255Z",
+  "dateLabel": "Monday, December 28, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 28,
-    "feelsLike": 32,
-    "high": 30,
-    "low": 26,
-    "rainChance": 74,
-    "condition": "Drizzle",
-    "fetchedAt": "2026-12-27T02:18:08.024Z"
+    "currentTemp": 29,
+    "feelsLike": 33,
+    "high": 31,
+    "low": 25,
+    "rainChance": 90,
+    "condition": "Dense drizzle",
+    "fetchedAt": "2026-12-28T02:41:57.359Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,64 +34,34 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM244QVFab01uVHB3OTFtN1dZeEphWE9zdEo3R2M2U1IzeTcySnZuYXd4QjVVSmpSVnQ0OEJkeGpBMGl3NzAxU0pvRUdtdU9Ya0ZIR2k3RTI0UktYSEtjcmxoY3BLWmJFQmk1TEdCdW1Id2VvWXRpNFBNTDhqWGJuTTU1Nmc3Qms5VTJLa2ZwaDNSYWNqU3hOamZ2QVJuU3ZwSkZRNE1zOA?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-26T19:10:36.000Z"
-        },
-        {
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5",
           "source": "TechCrunch",
-          "publishedAt": "2026-12-26T18:25:12.000Z"
+          "publishedAt": "2026-12-27T19:32:22.000Z"
         },
         {
-          "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVTh1VVdsLWJIVWdvX1hJNTVfZEZOZjlqY2dIekRTRXFtcHVEN0dHWTBrWEdoYlAxOU9LR05TTE54WDVhZ0x6OURIZkl1MmU0eVNJQ1NXWTJOUVJ1b1QwaHlSdzFCbFJvdUZwa1IyQnRMUUZxWDRMODFWU0xHYnlqRHIzUVJhNnYxQjFQSWhEVEwzc3R2ODlQWmdn?oc=5",
+          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
+          "source": "WIRED",
+          "publishedAt": "2026-12-26T10:30:00.000Z"
+        },
+        {
+          "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaElTd0hsRmYzeVk1V3djcEtsRWZIcWowTW9nVk1SMHZWclQ3Qnhsc2h6NF9nTlRmaGp1cXQ2UHNZdUxSWno5MVRyQVpMSXVQRDRmZjRLWDJ1azBkMzY4TTNNMEIybjhBZ210SEh0WXpadVdDZnc2SzFlbW5nWTh1VU5HeG9FUzJ1OW9adDRsMUhhdVZoOTdKSUw4cXZaQWVvblJhTjVaSQ?oc=5",
           "source": "The Decoder",
-          "publishedAt": "2026-12-26T09:34:13.000Z"
+          "publishedAt": "2026-12-26T09:34:32.000Z"
         },
         {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3hGOENucW0xaGxGMktuMzB4el9GaWV5eXh5b0FDc2JkNTlmYTFlT1RBRnlqQUZIZ2pzcU1McjM4bGZ6THluUDJmdkd6VGdxWF9WSUpIRk01Yl9XdFNFV3Y0VnByNFRhQ0lseno5Q2kyR0NGdnVmUUh5eTk0YWNNNnc0SlVOTW9Lc3BmRw?oc=5",
           "source": "TechCrunch",
-          "publishedAt": "2026-12-24T15:00:00.000Z"
+          "publishedAt": "2026-12-25T23:25:29.000Z"
         }
       ]
     },
     {
       "topic": "AI Dev Tools & Releases",
-      "items": [
-        {
-          "title": "AI Coding Agent Debugging Ruby: rdbg Batch Mode & Rake Fix | AgentsPulse",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OdTJFMVBLZVVPbFd0aFdWWVctUFozZ1J1Z2wwNDJ0dDAtNHlvWk5LWHQ4Q084ZGFsNFhvY0FaMVhNOVJBTW4wb19LQlJ2WVBPTkFKRE93Y1FXeWl3RjNxeFllWHhOUzE1RENraHR4LWlpV1lLMXpvMXFmNA?oc=5",
-          "source": "GitHub",
-          "publishedAt": "2026-12-25T16:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "topic": "Verified AI Leaks & Early Reports",
-      "items": [
-        {
-          "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-21T19:21:48.000Z"
-        },
-        {
-          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-25T06:03:00.000Z"
-        },
-        {
-          "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-          "source": "Reuters",
-          "publishedAt": "2026-12-23T07:34:51.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "topic": "AI Deals, Funding & Pricing",
@@ -103,7 +73,14 @@
     },
     {
       "topic": "Google DeepMind Official",
-      "items": []
+      "items": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "Google DeepMind Official",
+          "publishedAt": "2026-12-27T14:50:31.000Z"
+        }
+      ]
     },
     {
       "topic": "Hugging Face & Open Weights",
@@ -111,5 +88,7 @@
     }
   ],
   "readLater": [],
-  "warnings": []
+  "warnings": [
+    "News: Verified AI Leaks & Early Reports: HTTP 429"
+  ]
 }
