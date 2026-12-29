@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-28T02:41:57.255Z",
-  "dateLabel": "Monday, December 28, 2026",
+  "generatedAt": "2026-12-29T04:34:47.255Z",
+  "dateLabel": "Tuesday, December 29, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 29,
-    "feelsLike": 33,
+    "currentTemp": 30,
+    "feelsLike": 36,
     "high": 31,
     "low": 25,
-    "rainChance": 90,
-    "condition": "Dense drizzle",
-    "fetchedAt": "2026-12-28T02:41:57.359Z"
+    "rainChance": 24,
+    "condition": "Light drizzle",
+    "fetchedAt": "2026-12-29T04:34:47.313Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,34 +34,76 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOE9SdlU0amFSNnA3ZDhRLV9vb2R0cFFBeTh3TWpsbUd2S2lYVktYQWZZQmN6Q3lSZEx6ZkJTYkZnVHJZVXhVMWZGZjJkVktpem5WNVlrdFE0MzdYVFBqSVpQakVlc1ZGaWwwMjBLQ18tNDFmQjJGUzlQLXFmUHdVSkRIQUdTck5vMWNjejRRSl9DZDRCVnF3bW1KWmpwaE5B?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-28T20:33:01.000Z"
+        },
+        {
+          "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-28T12:02:01.000Z"
+        },
+        {
+          "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
+          "source": "The Information",
+          "publishedAt": "2026-12-28T15:01:00.000Z"
+        },
+        {
           "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPODMxcWRFUFpwd25rdlI5MjJ2aENlSU5FRDlDTWZ5OVEtcFZYc3JzMGtTbHl1X292OElMVURoRmNtdGZaM0dUSVNDSnNjbFVZOWtNMnEwZjR3enZVdTBrRG5WSjF1VjNQSVBKTVJDanN4TkpEOHFXblllYURwcEJrN3lycHdlSjZoWW9vVEthSzMwVkFSVkNGVENEenZlMk9TaGc3bExiUm90cFVqY29JRVVsVzBBNDlJNE5Kb19hdDhJb3ZrMlBfTWVyMHB2ZWNkc25CeUwwa0k2MUozNXN4eQ?oc=5",
           "source": "TechCrunch",
           "publishedAt": "2026-12-27T19:32:22.000Z"
-        },
-        {
-          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
-          "source": "WIRED",
-          "publishedAt": "2026-12-26T10:30:00.000Z"
-        },
-        {
-          "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaElTd0hsRmYzeVk1V3djcEtsRWZIcWowTW9nVk1SMHZWclQ3Qnhsc2h6NF9nTlRmaGp1cXQ2UHNZdUxSWno5MVRyQVpMSXVQRDRmZjRLWDJ1azBkMzY4TTNNMEIybjhBZ210SEh0WXpadVdDZnc2SzFlbW5nWTh1VU5HeG9FUzJ1OW9adDRsMUhhdVZoOTdKSUw4cXZaQWVvblJhTjVaSQ?oc=5",
-          "source": "The Decoder",
-          "publishedAt": "2026-12-26T09:34:32.000Z"
-        },
-        {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3hGOENucW0xaGxGMktuMzB4el9GaWV5eXh5b0FDc2JkNTlmYTFlT1RBRnlqQUZIZ2pzcU1McjM4bGZ6THluUDJmdkd6VGdxWF9WSUpIRk01Yl9XdFNFV3Y0VnByNFRhQ0lseno5Q2kyR0NGdnVmUUh5eTk0YWNNNnc0SlVOTW9Lc3BmRw?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-25T23:25:29.000Z"
         }
       ]
     },
     {
       "topic": "AI Dev Tools & Releases",
-      "items": []
+      "items": [
+        {
+          "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQjJKV1dzcDM5UlVuT0pQYmJPOGhtc2tZd0pFRVRpeHpvZWVidG9aTVZBTmdiMGxlSWNZNGFPRXcxVUNwMXJUaGMyakVNZDdvVl9UbVNXb2JHZklsRjhvQzBXZTZmaG5pZHg2ZERtUWZGTWwwbHhBU2duZUdJLTRsTG9zdl90ZGFLaTNyMEpCb1Vzbm84U3R3OS1TRk0?oc=5",
+          "source": "The Decoder",
+          "publishedAt": "2026-12-28T18:41:12.000Z"
+        },
+        {
+          "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtN1VJUFNvcXFUMG1IX01wa0xQRTkxSDdqOUEycmE0dDJnZGNWUEhFNjdqYkZKQWR1YXhaOWdfMlJzXzZFc1pxRE9WUG40Ny14M1cxLU1mYXlaYmpWd3g4?oc=5",
+          "source": "The New Stack",
+          "publishedAt": "2026-12-28T22:21:50.000Z"
+        },
+        {
+          "title": "AMD EPYC vs Intel Xeon Benchmark: AI Coding Agent Speed | AgentsPulse",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40QmNDMks5bFRabnJIT3diODM5ZFktWWVuSVdUS19RVGlQMnc5bVdHOTNVd2pMZ2RuWk1YNXdyRHVkdGRVam03dlJ3YXoyeTA2SlZDUHhNSDBjd0N2UFVKdUFGcFRJeFF6YUpzdG94WWthOWdodHpzelRNX1AtQQ?oc=5",
+          "source": "GitHub",
+          "publishedAt": "2026-12-27T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "topic": "Verified AI Leaks & Early Reports",
+      "items": [
+        {
+          "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-28T20:49:47.000Z"
+        },
+        {
+          "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-28T10:10:57.000Z"
+        },
+        {
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-27T21:39:00.000Z"
+        }
+      ]
     },
     {
       "topic": "AI Deals, Funding & Pricing",
@@ -73,14 +115,7 @@
     },
     {
       "topic": "Google DeepMind Official",
-      "items": [
-        {
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "source": "Google DeepMind Official",
-          "publishedAt": "2026-12-27T14:50:31.000Z"
-        }
-      ]
+      "items": []
     },
     {
       "topic": "Hugging Face & Open Weights",
@@ -88,7 +123,5 @@
     }
   ],
   "readLater": [],
-  "warnings": [
-    "News: Verified AI Leaks & Early Reports: HTTP 429"
-  ]
+  "warnings": []
 }
