@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-29T04:34:47.255Z",
-  "dateLabel": "Tuesday, December 29, 2026",
+  "generatedAt": "2026-12-30T03:16:33.973Z",
+  "dateLabel": "Wednesday, December 30, 2026",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
-    "currentTemp": 30,
-    "feelsLike": 36,
-    "high": 31,
+    "currentTemp": 33,
+    "feelsLike": 37,
+    "high": 33,
     "low": 25,
-    "rainChance": 24,
+    "rainChance": 20,
     "condition": "Light drizzle",
-    "fetchedAt": "2026-12-29T04:34:47.313Z"
+    "fetchedAt": "2026-12-30T03:16:34.136Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,28 +34,28 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOE9SdlU0amFSNnA3ZDhRLV9vb2R0cFFBeTh3TWpsbUd2S2lYVktYQWZZQmN6Q3lSZEx6ZkJTYkZnVHJZVXhVMWZGZjJkVktpem5WNVlrdFE0MzdYVFBqSVpQakVlc1ZGaWwwMjBLQ18tNDFmQjJGUzlQLXFmUHdVSkRIQUdTck5vMWNjejRRSl9DZDRCVnF3bW1KWmpwaE5B?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-28T20:33:01.000Z"
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-29T22:13:28.000Z"
         },
         {
-          "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
-          "source": "Bloomberg",
-          "publishedAt": "2026-12-28T12:02:01.000Z"
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2026-12-29T16:11:44.000Z"
         },
         {
-          "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
-          "source": "The Information",
-          "publishedAt": "2026-12-28T15:01:00.000Z"
+          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-29T19:17:00.000Z"
         },
         {
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPODMxcWRFUFpwd25rdlI5MjJ2aENlSU5FRDlDTWZ5OVEtcFZYc3JzMGtTbHl1X292OElMVURoRmNtdGZaM0dUSVNDSnNjbFVZOWtNMnEwZjR3enZVdTBrRG5WSjF1VjNQSVBKTVJDanN4TkpEOHFXblllYURwcEJrN3lycHdlSjZoWW9vVEthSzMwVkFSVkNGVENEenZlMk9TaGc3bExiUm90cFVqY29JRVVsVzBBNDlJNE5Kb19hdDhJb3ZrMlBfTWVyMHB2ZWNkc25CeUwwa0k2MUozNXN4eQ?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-12-27T19:32:22.000Z"
+          "title": "FBI investigates theft of Google’s state of the art AI model",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFB5MzhiRUtDOEFlOGhmR25teGdZR3U1dVljZjNzRmVFWHppcFlZMWxMdm5fNnFiRjdGQUU3Q041NXJjZkktaUtXNEJpd3ViVmR5WmkweDJaUWV3UHE3X0g1Z2x5QTlSQU1TbmhIVzZNTmg0QUFsYk10cldvTjZrTkNhVFM?oc=5",
+          "source": "Financial Times",
+          "publishedAt": "2026-12-29T19:11:29.000Z"
         }
       ]
     },
@@ -63,22 +63,16 @@
       "topic": "AI Dev Tools & Releases",
       "items": [
         {
-          "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQjJKV1dzcDM5UlVuT0pQYmJPOGhtc2tZd0pFRVRpeHpvZWVidG9aTVZBTmdiMGxlSWNZNGFPRXcxVUNwMXJUaGMyakVNZDdvVl9UbVNXb2JHZklsRjhvQzBXZTZmaG5pZHg2ZERtUWZGTWwwbHhBU2duZUdJLTRsTG9zdl90ZGFLaTNyMEpCb1Vzbm84U3R3OS1TRk0?oc=5",
+          "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlk4aUJvd0NzQVNDb2FOY3VLTWdyRjlsdjdHZ2YyTjkyWTF6OXhrRUNrSng0YzlkSlBDRGozbXFrV1YxaF9xRnkwN2tid3VzTlhCTW91YjJuejloSW01ZjkwSlJGMTh0TVVBd2VxLWkzQXlab3VHcFdNX2hWckhDY0ZqQTZ4QkIyR0hCRDBXTmlIMWNBSGlsQnhiOHNzNWoyY0RJbXVzM29COVZlNUpkbVp0Z0Y?oc=5",
           "source": "The Decoder",
-          "publishedAt": "2026-12-28T18:41:12.000Z"
+          "publishedAt": "2026-12-29T10:16:13.000Z"
         },
         {
-          "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtN1VJUFNvcXFUMG1IX01wa0xQRTkxSDdqOUEycmE0dDJnZGNWUEhFNjdqYkZKQWR1YXhaOWdfMlJzXzZFc1pxRE9WUG40Ny14M1cxLU1mYXlaYmpWd3g4?oc=5",
-          "source": "The New Stack",
-          "publishedAt": "2026-12-28T22:21:50.000Z"
-        },
-        {
-          "title": "AMD EPYC vs Intel Xeon Benchmark: AI Coding Agent Speed | AgentsPulse",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40QmNDMks5bFRabnJIT3diODM5ZFktWWVuSVdUS19RVGlQMnc5bVdHOTNVd2pMZ2RuWk1YNXdyRHVkdGRVam03dlJ3YXoyeTA2SlZDUHhNSDBjd0N2UFVKdUFGcFRJeFF6YUpzdG94WWthOWdodHpzelRNX1AtQQ?oc=5",
+          "title": "Claude Code Bug Prevention Results: What 30–40% and a 120-Bug Test Actually Show",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORVp2OE1WYlFNUnN3ZDU5bnU0LTRIbEZYYVhwYUpnNnB0aU9kWmtobExwVzgtYzdlMm0zSDJpT2Q4TDNTb2h1X3BYZUR1WmdXTmpkOWY0d0c0UDYzSnFBRlRMc1NyaUZJT0ZkdTloZkZuaXJ1TnRqcFVyRE9WdEt2bw?oc=5",
           "source": "GitHub",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "publishedAt": "2026-12-28T16:00:00.000Z"
         }
       ]
     },
@@ -86,22 +80,22 @@
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+          "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-28T20:49:47.000Z"
+          "publishedAt": "2026-12-30T01:41:15.000Z"
         },
         {
-          "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+          "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-28T10:10:57.000Z"
+          "publishedAt": "2026-12-30T02:47:24.000Z"
         },
         {
-          "title": "Trump will not sign China AI chip bill but will let it become law",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-27T21:39:00.000Z"
+          "publishedAt": "2026-12-24T18:00:44.000Z"
         }
       ]
     },
