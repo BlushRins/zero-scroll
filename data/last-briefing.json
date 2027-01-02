@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2027-01-01T03:33:38.421Z",
-  "dateLabel": "Friday, January 1, 2027",
+  "generatedAt": "2027-01-02T03:07:35.206Z",
+  "dateLabel": "Saturday, January 2, 2027",
   "timezone": "Asia/Manila",
   "weather": {
     "city": "Manila",
     "unit": "°C",
     "currentTemp": 32,
-    "feelsLike": 37,
+    "feelsLike": 36,
     "high": 33,
-    "low": 24,
-    "rainChance": 51,
-    "condition": "Light drizzle",
-    "fetchedAt": "2027-01-01T03:33:38.542Z"
+    "low": 26,
+    "rainChance": 100,
+    "condition": "Drizzle",
+    "fetchedAt": "2027-01-02T03:07:35.318Z"
   },
   "schedule": [],
   "dueSoon": [
@@ -34,55 +34,56 @@
       "topic": "Famous AI News & Updates",
       "items": [
         {
-          "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5",
-          "source": "The Guardian",
-          "publishedAt": "2026-12-31T12:00:00.000Z"
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+          "source": "CNBC",
+          "publishedAt": "2027-01-01T11:00:01.000Z"
         },
         {
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTlsdHZHN3RBVXZWX2VhV213b2I2QUdFbWJsQlY5eVE1WENyTjhfLXhCMmhuMlU2eEZSRHVTN3NUeEhYdWkxQmVPcW11VlltNlFyb1VwN3BzYzVCMERSZk5VS3kyclZkSDJlZmtzTGRXUFkyOF9SWkxpYWZ3U2lIR0hlejRDckxDZzdJVVBR?oc=5",
-          "source": "The Verge",
-          "publishedAt": "2026-12-30T14:28:47.000Z"
-        },
-        {
-          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
-          "source": "The Guardian",
-          "publishedAt": "2026-12-29T15:15:00.000Z"
-        },
-        {
-          "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeVlIeVhLSHBqeDkzS2ZOWldObUphRmZkejVnWlJVMlhCYVJDemdBVE5aV1I3dlhJb0lhbGVKdTMwYzl6SUdhR3JCY3ZxM2FSdTdnUmM4QmxnTGZZTUZ5R3FSUVRMVHYyZjlSZVFZV0lvRUtZckFkcWw1aDE1cU4xWlVoVDdSb1FjamtHanNZcUw4ZF95cW5ybFd5VDJMNE1vWHJwcUFRNGc4SU41SUN5QkRzN3hmYjk2VWpyTFZn?oc=5",
+          "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5",
           "source": "The Decoder",
-          "publishedAt": "2026-12-30T10:08:23.000Z"
+          "publishedAt": "2027-01-01T16:01:51.000Z"
+        },
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
+          "source": "BBC",
+          "publishedAt": "2026-12-30T10:47:35.000Z"
         }
       ]
     },
     {
       "topic": "AI Dev Tools & Releases",
-      "items": []
+      "items": [
+        {
+          "title": "A researcher typed \"hi\" into OpenAI’s Codex — and seven private credentials left his computer",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3N3pWR0p2NUU2ejNmMVhiR3JXSDhuemw3UDVmT01xUFI2end3Y2tKMjVfTWJEaDRJR1d5akIzWmU1OEZnNWNQdlJtMjB3cDVRM0hrQ2o2dW9aQ1N4RDlV?oc=5",
+          "source": "The New Stack",
+          "publishedAt": "2027-01-01T22:12:05.000Z"
+        }
+      ]
     },
     {
       "topic": "Verified AI Leaks & Early Reports",
       "items": [
         {
-          "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+          "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-31T17:44:15.000Z"
+          "publishedAt": "2027-01-01T14:07:09.000Z"
         },
         {
-          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+          "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-27T00:32:35.000Z"
+          "publishedAt": "2027-01-01T11:43:52.000Z"
         },
         {
-          "title": "UK watchdog tells consumers not to share bank details with AI agents",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+          "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckoxYkRDQ1FTLTRvWnBxOXNHNktnTmZYak5nSnA4cUVNWDVUNFVVWlc5QVZTc180RVB2ZVhDV3FpVUtTUTR4U19tT0lHb3M4Ym9Zbjlka1dXTFBnZDl1bGpidEtBRk93dnQzVzFZTlFrU0FHeEZxUnlpcUllalFvc2lzSE1DbnMzZVJ2dy1PdnhET2M0MThDNUJCeU1uZ3M?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-29T00:09:17.000Z"
+          "publishedAt": "2026-12-30T20:33:00.000Z"
         }
       ]
     },
@@ -100,14 +101,7 @@
     },
     {
       "topic": "Hugging Face & Open Weights",
-      "items": [
-        {
-          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-          "url": "https://huggingface.co/blog/agentic-resource-discovery",
-          "source": "Hugging Face & Open Weights",
-          "publishedAt": "2026-12-30T00:00:00.000Z"
-        }
-      ]
+      "items": []
     }
   ],
   "readLater": [],
